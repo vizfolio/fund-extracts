@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-02T15:13:47+00:00",
+  "generated_at": "2026-11-09T15:43:16+00:00",
   "funds": [
     {
       "series_id": "S000002233",
@@ -9,8 +9,8 @@
       "tickers": [
         "VUSXX"
       ],
-      "latest_period": "2026-09-30",
-      "latest_accession": "0001410368-26-102790"
+      "latest_period": "2026-10-31",
+      "latest_accession": "0001410368-26-111036"
     },
     {
       "series_id": "S000002564",
@@ -131,8 +131,8 @@
       "tickers": [
         "VMFXX"
       ],
-      "latest_period": "2026-09-30",
-      "latest_accession": "0001410368-26-102807"
+      "latest_period": "2026-10-31",
+      "latest_accession": "0001410368-26-111034"
     },
     {
       "series_id": "S000030005",
