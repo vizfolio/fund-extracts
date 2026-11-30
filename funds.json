@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-23T17:45:46+00:00",
+  "generated_at": "2026-11-30T18:49:04+00:00",
   "funds": [
     {
       "series_id": "S000002233",
@@ -37,8 +37,8 @@
         "VFINX",
         "VOO"
       ],
-      "latest_period": "2026-06-30",
-      "latest_accession": "0000036405-26-000473"
+      "latest_period": "2026-09-30",
+      "latest_accession": "0000036405-26-000657"
     },
     {
       "series_id": "S000002845",
@@ -51,8 +51,8 @@
         "VSCPX",
         "VSMAX"
       ],
-      "latest_period": "2026-06-30",
-      "latest_accession": "0000036405-26-000472"
+      "latest_period": "2026-09-30",
+      "latest_accession": "0000036405-26-000662"
     },
     {
       "series_id": "S000002847",
@@ -64,8 +64,8 @@
         "VSIAX",
         "VSIIX"
       ],
-      "latest_period": "2026-06-30",
-      "latest_accession": "0000036405-26-000476"
+      "latest_period": "2026-09-30",
+      "latest_accession": "0000036405-26-000656"
     },
     {
       "series_id": "S000002848",
@@ -79,8 +79,8 @@
         "VTSAX",
         "VTSMX"
       ],
-      "latest_period": "2026-06-30",
-      "latest_accession": "0000036405-26-000480"
+      "latest_period": "2026-09-30",
+      "latest_accession": "0000036405-26-000663"
     },
     {
       "series_id": "S000002924",
@@ -121,8 +121,8 @@
         "VTMGX",
         "VTMNX"
       ],
-      "latest_period": "2026-06-30",
-      "latest_accession": "0000923202-26-000149"
+      "latest_period": "2026-09-30",
+      "latest_accession": "0000923202-26-000212"
     },
     {
       "series_id": "S000004462",
