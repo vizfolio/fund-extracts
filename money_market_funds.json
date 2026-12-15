@@ -1,7 +1,7 @@
 {
   "funds": [
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -15,8 +15,8 @@
       "registrant_name": "Northwestern Mutual Series Fund, Inc.",
       "seeks_stable_price": true,
       "series_id": "S000000048",
-      "source_filing": "0000742212-26-000033",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/742212/000074221226000033/primary_doc.xml",
+      "source_filing": "0000742212-26-000035",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/742212/000074221226000035/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -219,7 +219,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -253,12 +253,12 @@
       "registrant_name": "Invesco Treasurer's Series Trust",
       "seeks_stable_price": true,
       "series_id": "S000000173",
-      "source_filing": "0001193125-26-451098",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/828806/000119312526451098/primary_doc.xml",
+      "source_filing": "0001193125-26-489579",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/828806/000119312526489579/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -276,12 +276,12 @@
       "registrant_name": "Invesco Treasurer's Series Trust",
       "seeks_stable_price": true,
       "series_id": "S000000176",
-      "source_filing": "0001193125-26-451097",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/828806/000119312526451097/primary_doc.xml",
+      "source_filing": "0001193125-26-489580",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/828806/000119312526489580/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -299,12 +299,12 @@
       "registrant_name": "Invesco Variable Insurance Funds",
       "seeks_stable_price": true,
       "series_id": "S000000185",
-      "source_filing": "0001193125-26-451102",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/896435/000119312526451102/primary_doc.xml",
+      "source_filing": "0001193125-26-489581",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/896435/000119312526489581/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -350,12 +350,12 @@
       "registrant_name": "SHORT TERM INVESTMENTS TRUST",
       "seeks_stable_price": true,
       "series_id": "S000000220",
-      "source_filing": "0001193125-26-451106",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/205007/000119312526451106/primary_doc.xml",
+      "source_filing": "0001193125-26-489587",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/205007/000119312526489587/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -393,12 +393,12 @@
       "registrant_name": "SHORT TERM INVESTMENTS TRUST",
       "seeks_stable_price": true,
       "series_id": "S000000221",
-      "source_filing": "0001193125-26-451104",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/205007/000119312526451104/primary_doc.xml",
+      "source_filing": "0001193125-26-489586",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/205007/000119312526489586/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -440,12 +440,12 @@
       "registrant_name": "SHORT TERM INVESTMENTS TRUST",
       "seeks_stable_price": true,
       "series_id": "S000000224",
-      "source_filing": "0001193125-26-451105",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/205007/000119312526451105/primary_doc.xml",
+      "source_filing": "0001193125-26-489585",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/205007/000119312526489585/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -503,8 +503,8 @@
       "registrant_name": "Invesco Investment Securities Funds",
       "seeks_stable_price": true,
       "series_id": "S000000253",
-      "source_filing": "0001193125-26-451095",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/842790/000119312526451095/primary_doc.xml",
+      "source_filing": "0001193125-26-489577",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/842790/000119312526489577/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -531,7 +531,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -549,12 +549,12 @@
       "registrant_name": "John Hancock Current Interest (Trust)",
       "seeks_stable_price": true,
       "series_id": "S000000623",
-      "source_filing": "0001193125-26-449039",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/26262/000119312526449039/primary_doc.xml",
+      "source_filing": "0001193125-26-489130",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/26262/000119312526489130/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -600,8 +600,8 @@
       "registrant_name": "MFS Series Trust I",
       "seeks_stable_price": true,
       "series_id": "S000000762",
-      "source_filing": "0001410368-26-110978",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/798244/000141036826110978/primary_doc.xml",
+      "source_filing": "0001410368-26-127519",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/798244/000141036826127519/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -693,7 +693,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -707,12 +707,12 @@
       "registrant_name": "Northern Funds",
       "seeks_stable_price": true,
       "series_id": "S000001266",
-      "source_filing": "0002066578-26-003588",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/916620/000206657826003588/primary_doc.xml",
+      "source_filing": "0002066578-26-004414",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/916620/000206657826004414/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -726,12 +726,12 @@
       "registrant_name": "Northern Funds",
       "seeks_stable_price": true,
       "series_id": "S000001267",
-      "source_filing": "0002066578-26-003589",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/916620/000206657826003589/primary_doc.xml",
+      "source_filing": "0002066578-26-004413",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/916620/000206657826004413/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -761,12 +761,12 @@
       "registrant_name": "Northern Institutional Funds",
       "seeks_stable_price": true,
       "series_id": "S000001275",
-      "source_filing": "0002066578-26-003596",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/710124/000206657826003596/primary_doc.xml",
+      "source_filing": "0002066578-26-004418",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/710124/000206657826004418/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -788,12 +788,12 @@
       "registrant_name": "Northern Institutional Funds",
       "seeks_stable_price": true,
       "series_id": "S000001286",
-      "source_filing": "0002066578-26-003597",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/710124/000206657826003597/primary_doc.xml",
+      "source_filing": "0002066578-26-004420",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/710124/000206657826004420/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -807,8 +807,8 @@
       "registrant_name": "Northern Institutional Funds",
       "seeks_stable_price": true,
       "series_id": "S000001289",
-      "source_filing": "0002066578-26-003600",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/710124/000206657826003600/primary_doc.xml",
+      "source_filing": "0002066578-26-004416",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/710124/000206657826004416/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -1175,7 +1175,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -1189,12 +1189,12 @@
       "registrant_name": "Securian Funds Trust",
       "seeks_stable_price": false,
       "series_id": "S000001671",
-      "source_filing": "0001410368-26-110981",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/766351/000141036826110981/primary_doc.xml",
+      "source_filing": "0001410368-26-127630",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/766351/000141036826127630/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -1212,12 +1212,12 @@
       "registrant_name": "JNL Investors Series Trust",
       "seeks_stable_price": true,
       "series_id": "S000001684",
-      "source_filing": "0001193125-26-451300",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1121257/000119312526451300/primary_doc.xml",
+      "source_filing": "0001193125-26-489467",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1121257/000119312526489467/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -1235,8 +1235,8 @@
       "registrant_name": "JNL Series Trust",
       "seeks_stable_price": true,
       "series_id": "S000001747",
-      "source_filing": "0001193125-26-451293",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/933691/000119312526451293/primary_doc.xml",
+      "source_filing": "0001193125-26-489313",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/933691/000119312526489313/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -1313,7 +1313,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -1327,12 +1327,12 @@
       "registrant_name": "Advanced Series Trust",
       "seeks_stable_price": true,
       "series_id": "S000002007",
-      "source_filing": "0001193125-26-450162",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/814679/000119312526450162/primary_doc.xml",
+      "source_filing": "0001193125-26-488632",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/814679/000119312526488632/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -1350,12 +1350,12 @@
       "registrant_name": "T. ROWE PRICE GOVERNMENT MONEY FUND, INC.",
       "seeks_stable_price": true,
       "series_id": "S000002140",
-      "source_filing": "0001193125-26-450833",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/316968/000119312526450833/primary_doc.xml",
+      "source_filing": "0001193125-26-488956",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/316968/000119312526488956/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Single State",
       "classes": [
         {
@@ -1373,12 +1373,12 @@
       "registrant_name": "T. ROWE PRICE STATE TAX-FREE FUNDS, INC.",
       "seeks_stable_price": true,
       "series_id": "S000002150",
-      "source_filing": "0001193125-26-450839",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/795384/000119312526450839/primary_doc.xml",
+      "source_filing": "0001193125-26-488958",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/795384/000119312526488958/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -1392,12 +1392,12 @@
       "registrant_name": "T. ROWE PRICE SUMMIT FUNDS, INC.",
       "seeks_stable_price": true,
       "series_id": "S000002151",
-      "source_filing": "0001193125-26-450832",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/912028/000119312526450832/primary_doc.xml",
+      "source_filing": "0001193125-26-488955",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/912028/000119312526488955/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -1411,12 +1411,12 @@
       "registrant_name": "T. ROWE PRICE RESERVE INVESTMENT FUNDS, INC.",
       "seeks_stable_price": true,
       "series_id": "S000002153",
-      "source_filing": "0001193125-26-450837",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1034386/000119312526450837/primary_doc.xml",
+      "source_filing": "0001193125-26-488957",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1034386/000119312526488957/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -1430,12 +1430,12 @@
       "registrant_name": "T. ROWE PRICE RESERVE INVESTMENT FUNDS, INC.",
       "seeks_stable_price": true,
       "series_id": "S000002154",
-      "source_filing": "0001193125-26-450841",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1034386/000119312526450841/primary_doc.xml",
+      "source_filing": "0001193125-26-488960",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1034386/000119312526488960/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
@@ -1453,12 +1453,12 @@
       "registrant_name": "T. ROWE PRICE TAX-EXEMPT MONEY FUND, INC.",
       "seeks_stable_price": true,
       "series_id": "S000002161",
-      "source_filing": "0001193125-26-450840",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/315748/000119312526450840/primary_doc.xml",
+      "source_filing": "0001193125-26-488959",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/315748/000119312526488959/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -1480,12 +1480,12 @@
       "registrant_name": "T. ROWE PRICE U.S. TREASURY FUNDS, INC.",
       "seeks_stable_price": true,
       "series_id": "S000002169",
-      "source_filing": "0001193125-26-450843",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/853437/000119312526450843/primary_doc.xml",
+      "source_filing": "0001193125-26-488961",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/853437/000119312526488961/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -1503,12 +1503,12 @@
       "registrant_name": "The Prudential Series Fund",
       "seeks_stable_price": true,
       "series_id": "S000002195",
-      "source_filing": "0001193125-26-450144",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/711175/000119312526450144/primary_doc.xml",
+      "source_filing": "0001193125-26-488625",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/711175/000119312526488625/primary_doc.xml",
       "stable_price_per_share": 10.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -1522,12 +1522,12 @@
       "registrant_name": "Vanguard Admiral Funds",
       "seeks_stable_price": true,
       "series_id": "S000002233",
-      "source_filing": "0001410368-26-111036",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/891190/000141036826111036/primary_doc.xml",
+      "source_filing": "0001410368-26-127638",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/891190/000141036826127638/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -1541,12 +1541,12 @@
       "registrant_name": "MFS SERIES TRUST IV",
       "seeks_stable_price": true,
       "series_id": "S000002435",
-      "source_filing": "0001410368-26-110974",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/63068/000141036826110974/primary_doc.xml",
+      "source_filing": "0001410368-26-127515",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/63068/000141036826127515/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Single State",
       "classes": [
         {
@@ -1560,12 +1560,12 @@
       "registrant_name": "Vanguard California Tax-Free Funds",
       "seeks_stable_price": true,
       "series_id": "S000002565",
-      "source_filing": "0001410368-26-111037",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/783401/000141036826111037/primary_doc.xml",
+      "source_filing": "0001410368-26-127639",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/783401/000141036826127639/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -1579,12 +1579,12 @@
       "registrant_name": "Vanguard CMT Funds",
       "seeks_stable_price": false,
       "series_id": "S000002575",
-      "source_filing": "0001410368-26-111038",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1273878/000141036826111038/primary_doc.xml",
+      "source_filing": "0001410368-26-127634",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1273878/000141036826127634/primary_doc.xml",
       "stable_price_per_share": 0.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -1602,12 +1602,12 @@
       "registrant_name": "MFS VARIABLE INSURANCE TRUST II",
       "seeks_stable_price": true,
       "series_id": "S000002643",
-      "source_filing": "0001410368-26-110976",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/719269/000141036826110976/primary_doc.xml",
+      "source_filing": "0001410368-26-127517",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/719269/000141036826127517/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -1621,12 +1621,12 @@
       "registrant_name": "UBS Series Funds",
       "seeks_stable_price": true,
       "series_id": "S000002682",
-      "source_filing": "0001410368-26-111077",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826111077/primary_doc.xml",
+      "source_filing": "0001410368-26-127598",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826127598/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -1640,8 +1640,8 @@
       "registrant_name": "UBS Series Funds",
       "seeks_stable_price": true,
       "series_id": "S000002684",
-      "source_filing": "0001410368-26-111076",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826111076/primary_doc.xml",
+      "source_filing": "0001410368-26-127594",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826127594/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -1664,7 +1664,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -1678,8 +1678,8 @@
       "registrant_name": "Pace Select Advisors Trust",
       "seeks_stable_price": true,
       "series_id": "S000002695",
-      "source_filing": "0001410368-26-111068",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/930007/000141036826111068/primary_doc.xml",
+      "source_filing": "0001410368-26-127585",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/930007/000141036826127585/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -1744,7 +1744,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
@@ -1758,12 +1758,12 @@
       "registrant_name": "Vanguard Municipal Bond Funds",
       "seeks_stable_price": true,
       "series_id": "S000002898",
-      "source_filing": "0001410368-26-111039",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/225997/000141036826111039/primary_doc.xml",
+      "source_filing": "0001410368-26-127641",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/225997/000141036826127641/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Single State",
       "classes": [
         {
@@ -1777,12 +1777,12 @@
       "registrant_name": "Vanguard New York Tax-Free Funds",
       "seeks_stable_price": true,
       "series_id": "S000002906",
-      "source_filing": "0001410368-26-111040",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/788599/000141036826111040/primary_doc.xml",
+      "source_filing": "0001410368-26-127640",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/788599/000141036826127640/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -1828,12 +1828,12 @@
       "registrant_name": "JPMORGAN TRUST I",
       "seeks_stable_price": true,
       "series_id": "S000002965",
-      "source_filing": "0002071691-26-025494",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1217286/000207169126025494/primary_doc.xml",
+      "source_filing": "0002071691-26-029360",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1217286/000207169126029360/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Single State",
       "classes": [
         {
@@ -1863,12 +1863,12 @@
       "registrant_name": "JPMORGAN TRUST I",
       "seeks_stable_price": true,
       "series_id": "S000002966",
-      "source_filing": "0002071691-26-025493",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1217286/000207169126025493/primary_doc.xml",
+      "source_filing": "0002071691-26-029356",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1217286/000207169126029356/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -1898,12 +1898,12 @@
       "registrant_name": "JPMORGAN TRUST I",
       "seeks_stable_price": true,
       "series_id": "S000002967",
-      "source_filing": "0002071691-26-025491",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1217286/000207169126025491/primary_doc.xml",
+      "source_filing": "0002071691-26-029355",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1217286/000207169126029355/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Single State",
       "classes": [
         {
@@ -1937,12 +1937,12 @@
       "registrant_name": "JPMORGAN TRUST I",
       "seeks_stable_price": true,
       "series_id": "S000002968",
-      "source_filing": "0002071691-26-025497",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1217286/000207169126025497/primary_doc.xml",
+      "source_filing": "0002071691-26-029361",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1217286/000207169126029361/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -1988,12 +1988,12 @@
       "registrant_name": "JPMORGAN TRUST I",
       "seeks_stable_price": false,
       "series_id": "S000002969",
-      "source_filing": "0002071691-26-025503",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1217286/000207169126025503/primary_doc.xml",
+      "source_filing": "0002071691-26-029365",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1217286/000207169126029365/primary_doc.xml",
       "stable_price_per_share": null
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
@@ -2023,8 +2023,8 @@
       "registrant_name": "JPMORGAN TRUST I",
       "seeks_stable_price": true,
       "series_id": "S000002970",
-      "source_filing": "0002071691-26-025501",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1217286/000207169126025501/primary_doc.xml",
+      "source_filing": "0002071691-26-029364",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1217286/000207169126029364/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -2055,7 +2055,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -2069,12 +2069,12 @@
       "registrant_name": "U.S. Government Money Market Fund",
       "seeks_stable_price": true,
       "series_id": "S000003657",
-      "source_filing": "0001193125-26-451125",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/899148/000119312526451125/primary_doc.xml",
+      "source_filing": "0001193125-26-489521",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/899148/000119312526489521/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -2088,12 +2088,12 @@
       "registrant_name": "VA U.S. Government Money Market Fund",
       "seeks_stable_price": true,
       "series_id": "S000003710",
-      "source_filing": "0001193125-26-451124",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1064046/000119312526451124/primary_doc.xml",
+      "source_filing": "0001193125-26-489520",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1064046/000119312526489520/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -2107,8 +2107,8 @@
       "registrant_name": "MML Series Investment Fund II",
       "seeks_stable_price": true,
       "series_id": "S000003835",
-      "source_filing": "0001410368-26-111060",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1317146/000141036826111060/primary_doc.xml",
+      "source_filing": "0001410368-26-127665",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1317146/000141036826127665/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -2154,7 +2154,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -2192,12 +2192,12 @@
       "registrant_name": "JPMORGAN TRUST II",
       "seeks_stable_price": true,
       "series_id": "S000003905",
-      "source_filing": "0002071691-26-025502",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/763852/000207169126025502/primary_doc.xml",
+      "source_filing": "0002071691-26-029363",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/763852/000207169126029363/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
@@ -2227,12 +2227,12 @@
       "registrant_name": "JPMORGAN TRUST II",
       "seeks_stable_price": true,
       "series_id": "S000003906",
-      "source_filing": "0002071691-26-025498",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/763852/000207169126025498/primary_doc.xml",
+      "source_filing": "0002071691-26-029357",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/763852/000207169126029357/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -2290,12 +2290,12 @@
       "registrant_name": "JPMORGAN TRUST II",
       "seeks_stable_price": true,
       "series_id": "S000003909",
-      "source_filing": "0002071691-26-025504",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/763852/000207169126025504/primary_doc.xml",
+      "source_filing": "0002071691-26-029366",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/763852/000207169126029366/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -2345,21 +2345,21 @@
       "registrant_name": "JPMORGAN TRUST II",
       "seeks_stable_price": true,
       "series_id": "S000003910",
-      "source_filing": "0002071691-26-025500",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/763852/000207169126025500/primary_doc.xml",
+      "source_filing": "0002071691-26-029359",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/763852/000207169126029359/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
-          "class_id": "C000011077",
-          "ticker": "MPSXX"
-        },
-        {
           "class_id": "C000011076",
           "ticker": "MPIXX"
+        },
+        {
+          "class_id": "C000011077",
+          "ticker": "MPSXX"
         }
       ],
       "is_retail": true,
@@ -2368,12 +2368,12 @@
       "registrant_name": "ProFunds",
       "seeks_stable_price": true,
       "series_id": "S000003950",
-      "source_filing": "0000910472-26-016739",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1039803/000091047226016739/primary_doc.xml",
+      "source_filing": "0000910472-26-019345",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1039803/000091047226019345/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -2387,8 +2387,8 @@
       "registrant_name": "ProFunds",
       "seeks_stable_price": true,
       "series_id": "S000003985",
-      "source_filing": "0000910472-26-016740",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1039803/000091047226016740/primary_doc.xml",
+      "source_filing": "0000910472-26-019346",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1039803/000091047226019346/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -2419,7 +2419,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -2437,12 +2437,12 @@
       "registrant_name": "Morgan Stanley U.S. Government Money Market Trust",
       "seeks_stable_price": true,
       "series_id": "S000004054",
-      "source_filing": "0001410368-26-111049",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/356409/000141036826111049/primary_doc.xml",
+      "source_filing": "0001410368-26-127747",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/356409/000141036826127747/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -2504,12 +2504,12 @@
       "registrant_name": "Morgan Stanley Institutional Liquidity Funds",
       "seeks_stable_price": true,
       "series_id": "S000004148",
-      "source_filing": "0001410368-26-111057",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1227155/000141036826111057/primary_doc.xml",
+      "source_filing": "0001410368-26-127755",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1227155/000141036826127755/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -2547,12 +2547,12 @@
       "registrant_name": "Morgan Stanley Institutional Liquidity Funds",
       "seeks_stable_price": true,
       "series_id": "S000004149",
-      "source_filing": "0001410368-26-111050",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1227155/000141036826111050/primary_doc.xml",
+      "source_filing": "0001410368-26-127749",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1227155/000141036826127749/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -2602,12 +2602,12 @@
       "registrant_name": "Morgan Stanley Institutional Liquidity Funds",
       "seeks_stable_price": true,
       "series_id": "S000004150",
-      "source_filing": "0001410368-26-111053",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1227155/000141036826111053/primary_doc.xml",
+      "source_filing": "0001410368-26-127753",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1227155/000141036826127753/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -2657,12 +2657,12 @@
       "registrant_name": "Morgan Stanley Institutional Liquidity Funds",
       "seeks_stable_price": false,
       "series_id": "S000004151",
-      "source_filing": "0001410368-26-111056",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1227155/000141036826111056/primary_doc.xml",
+      "source_filing": "0001410368-26-127754",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1227155/000141036826127754/primary_doc.xml",
       "stable_price_per_share": 0.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
@@ -2708,12 +2708,12 @@
       "registrant_name": "Morgan Stanley Institutional Liquidity Funds",
       "seeks_stable_price": true,
       "series_id": "S000004152",
-      "source_filing": "0001410368-26-111052",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1227155/000141036826111052/primary_doc.xml",
+      "source_filing": "0001410368-26-127752",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1227155/000141036826127752/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -2763,12 +2763,12 @@
       "registrant_name": "Morgan Stanley Institutional Liquidity Funds",
       "seeks_stable_price": true,
       "series_id": "S000004153",
-      "source_filing": "0001410368-26-111055",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1227155/000141036826111055/primary_doc.xml",
+      "source_filing": "0001410368-26-127750",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1227155/000141036826127750/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -2830,8 +2830,8 @@
       "registrant_name": "Morgan Stanley Institutional Liquidity Funds",
       "seeks_stable_price": true,
       "series_id": "S000004154",
-      "source_filing": "0001410368-26-111051",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1227155/000141036826111051/primary_doc.xml",
+      "source_filing": "0001410368-26-127751",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1227155/000141036826127751/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -2931,7 +2931,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -2945,12 +2945,12 @@
       "registrant_name": "Vanguard Variable Insurance Funds",
       "seeks_stable_price": true,
       "series_id": "S000004391",
-      "source_filing": "0001410368-26-111041",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/857490/000141036826111041/primary_doc.xml",
+      "source_filing": "0001410368-26-127637",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/857490/000141036826127637/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -2964,12 +2964,12 @@
       "registrant_name": "Vanguard Money Market Reserves",
       "seeks_stable_price": true,
       "series_id": "S000004462",
-      "source_filing": "0001410368-26-111034",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/106830/000141036826111034/primary_doc.xml",
+      "source_filing": "0001410368-26-127636",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/106830/000141036826127636/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -2983,12 +2983,12 @@
       "registrant_name": "Vanguard Money Market Reserves",
       "seeks_stable_price": true,
       "series_id": "S000004463",
-      "source_filing": "0001410368-26-111035",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/106830/000141036826111035/primary_doc.xml",
+      "source_filing": "0001410368-26-127635",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/106830/000141036826127635/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
@@ -3006,12 +3006,12 @@
       "registrant_name": "Charles Schwab Family of Funds",
       "seeks_stable_price": true,
       "series_id": "S000004500",
-      "source_filing": "0001410368-26-111028",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/857156/000141036826111028/primary_doc.xml",
+      "source_filing": "0001410368-26-127725",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/857156/000141036826127725/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -3033,12 +3033,12 @@
       "registrant_name": "Charles Schwab Family of Funds",
       "seeks_stable_price": true,
       "series_id": "S000004506",
-      "source_filing": "0001410368-26-111030",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/857156/000141036826111030/primary_doc.xml",
+      "source_filing": "0001410368-26-127727",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/857156/000141036826127727/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -3056,12 +3056,12 @@
       "registrant_name": "Charles Schwab Family of Funds",
       "seeks_stable_price": true,
       "series_id": "S000004507",
-      "source_filing": "0001410368-26-111023",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/857156/000141036826111023/primary_doc.xml",
+      "source_filing": "0001410368-26-127723",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/857156/000141036826127723/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -3079,12 +3079,12 @@
       "registrant_name": "Charles Schwab Family of Funds",
       "seeks_stable_price": true,
       "series_id": "S000004508",
-      "source_filing": "0001410368-26-111031",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/857156/000141036826111031/primary_doc.xml",
+      "source_filing": "0001410368-26-127728",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/857156/000141036826127728/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
@@ -3102,12 +3102,12 @@
       "registrant_name": "Charles Schwab Family of Funds",
       "seeks_stable_price": true,
       "series_id": "S000004511",
-      "source_filing": "0001410368-26-111029",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/857156/000141036826111029/primary_doc.xml",
+      "source_filing": "0001410368-26-127726",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/857156/000141036826127726/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Single State",
       "classes": [
         {
@@ -3125,12 +3125,12 @@
       "registrant_name": "Charles Schwab Family of Funds",
       "seeks_stable_price": true,
       "series_id": "S000004512",
-      "source_filing": "0001410368-26-111024",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/857156/000141036826111024/primary_doc.xml",
+      "source_filing": "0001410368-26-127724",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/857156/000141036826127724/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Single State",
       "classes": [
         {
@@ -3148,12 +3148,12 @@
       "registrant_name": "Charles Schwab Family of Funds",
       "seeks_stable_price": true,
       "series_id": "S000004513",
-      "source_filing": "0001410368-26-111025",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/857156/000141036826111025/primary_doc.xml",
+      "source_filing": "0001410368-26-127722",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/857156/000141036826127722/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -3175,33 +3175,33 @@
       "registrant_name": "Prudential Government Money Market Fund, Inc.",
       "seeks_stable_price": true,
       "series_id": "S000004517",
-      "source_filing": "0001193125-26-450179",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/67590/000119312526450179/primary_doc.xml",
+      "source_filing": "0001193125-26-488630",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/67590/000119312526488630/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
-          "class_id": "C000013076",
-          "ticker": "FTYXX"
-        },
-        {
-          "class_id": "C000013075",
-          "ticker": "FOIXX"
+          "class_id": "C000013037",
+          "ticker": "FSIXX"
         },
         {
           "class_id": "C000013074",
           "ticker": "FOXXX"
         },
         {
-          "class_id": "C000056567",
-          "ticker": "FOPXX"
+          "class_id": "C000013075",
+          "ticker": "FOIXX"
         },
         {
-          "class_id": "C000013037",
-          "ticker": "FSIXX"
+          "class_id": "C000013076",
+          "ticker": "FTYXX"
+        },
+        {
+          "class_id": "C000056567",
+          "ticker": "FOPXX"
         },
         {
           "class_id": "C000141702",
@@ -3214,33 +3214,33 @@
       "registrant_name": "Fidelity Colchester Street Trust",
       "seeks_stable_price": true,
       "series_id": "S000004818",
-      "source_filing": "0000035402-26-006955",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/356173/000003540226006955/primary_doc.xml",
+      "source_filing": "0000035402-26-007788",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/356173/000003540226007788/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
-          "class_id": "C000013079",
-          "ticker": "FTUXX"
-        },
-        {
-          "class_id": "C000013078",
-          "ticker": "FCSXX"
+          "class_id": "C000013038",
+          "ticker": "FISXX"
         },
         {
           "class_id": "C000013077",
           "ticker": "FCEXX"
         },
         {
-          "class_id": "C000056568",
-          "ticker": "FTVXX"
+          "class_id": "C000013078",
+          "ticker": "FCSXX"
         },
         {
-          "class_id": "C000013038",
-          "ticker": "FISXX"
+          "class_id": "C000013079",
+          "ticker": "FTUXX"
+        },
+        {
+          "class_id": "C000056568",
+          "ticker": "FTVXX"
         },
         {
           "class_id": "C000141703",
@@ -3253,29 +3253,29 @@
       "registrant_name": "Fidelity Colchester Street Trust",
       "seeks_stable_price": true,
       "series_id": "S000004819",
-      "source_filing": "0000035402-26-006932",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/356173/000003540226006932/primary_doc.xml",
+      "source_filing": "0000035402-26-007779",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/356173/000003540226007779/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
-          "class_id": "C000013082",
-          "ticker": "FGEXX"
-        },
-        {
-          "class_id": "C000013081",
-          "ticker": "FCGXX"
+          "class_id": "C000013039",
+          "ticker": "FIGXX"
         },
         {
           "class_id": "C000013080",
           "ticker": "FCVXX"
         },
         {
-          "class_id": "C000013039",
-          "ticker": "FIGXX"
+          "class_id": "C000013081",
+          "ticker": "FCGXX"
+        },
+        {
+          "class_id": "C000013082",
+          "ticker": "FGEXX"
         },
         {
           "class_id": "C000141704",
@@ -3288,33 +3288,33 @@
       "registrant_name": "Fidelity Colchester Street Trust",
       "seeks_stable_price": true,
       "series_id": "S000004820",
-      "source_filing": "0000035402-26-006940",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/356173/000003540226006940/primary_doc.xml",
+      "source_filing": "0000035402-26-007799",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/356173/000003540226007799/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
-          "class_id": "C000013088",
-          "ticker": "FMYXX"
-        },
-        {
-          "class_id": "C000013087",
-          "ticker": "FCOXX"
+          "class_id": "C000013041",
+          "ticker": "FMPXX"
         },
         {
           "class_id": "C000013086",
           "ticker": "FCIXX"
         },
         {
-          "class_id": "C000056571",
-          "ticker": "FNSXX"
+          "class_id": "C000013087",
+          "ticker": "FCOXX"
         },
         {
-          "class_id": "C000013041",
-          "ticker": "FMPXX"
+          "class_id": "C000013088",
+          "ticker": "FMYXX"
+        },
+        {
+          "class_id": "C000056571",
+          "ticker": "FNSXX"
         }
       ],
       "is_retail": true,
@@ -3323,29 +3323,29 @@
       "registrant_name": "Fidelity Colchester Street Trust",
       "seeks_stable_price": true,
       "series_id": "S000004822",
-      "source_filing": "0000035402-26-006942",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/356173/000003540226006942/primary_doc.xml",
+      "source_filing": "0000035402-26-007782",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/356173/000003540226007782/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
-          "class_id": "C000013091",
-          "ticker": "FSXXX"
-        },
-        {
-          "class_id": "C000013090",
-          "ticker": "FETXX"
+          "class_id": "C000013042",
+          "ticker": "FTCXX"
         },
         {
           "class_id": "C000013089",
           "ticker": "FEXXX"
         },
         {
-          "class_id": "C000013042",
-          "ticker": "FTCXX"
+          "class_id": "C000013090",
+          "ticker": "FETXX"
+        },
+        {
+          "class_id": "C000013091",
+          "ticker": "FSXXX"
         }
       ],
       "is_retail": true,
@@ -3354,8 +3354,8 @@
       "registrant_name": "Fidelity Colchester Street Trust",
       "seeks_stable_price": true,
       "series_id": "S000004823",
-      "source_filing": "0000035402-26-006953",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/356173/000003540226006953/primary_doc.xml",
+      "source_filing": "0000035402-26-007789",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/356173/000003540226007789/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -3386,7 +3386,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -3424,12 +3424,12 @@
       "registrant_name": "The HSBC Funds",
       "seeks_stable_price": true,
       "series_id": "S000005047",
-      "source_filing": "0001410368-26-110904",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/798290/000141036826110904/primary_doc.xml",
+      "source_filing": "0001410368-26-127584",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/798290/000141036826127584/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -3453,6 +3453,10 @@
           "ticker": "HTPXX"
         },
         {
+          "class_id": "C000283052",
+          "ticker": null
+        },
+        {
           "class_id": "C000013808",
           "ticker": "HWAXX"
         },
@@ -3467,8 +3471,8 @@
       "registrant_name": "The HSBC Funds",
       "seeks_stable_price": true,
       "series_id": "S000005052",
-      "source_filing": "0001410368-26-110905",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/798290/000141036826110905/primary_doc.xml",
+      "source_filing": "0001410368-26-127583",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/798290/000141036826127583/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -3596,7 +3600,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Single State",
       "classes": [
         {
@@ -3604,12 +3608,12 @@
           "ticker": "FSPXX"
         },
         {
-          "class_id": "C000238263",
-          "ticker": "FABXX"
-        },
-        {
           "class_id": "C000047918",
           "ticker": "FSBXX"
+        },
+        {
+          "class_id": "C000238263",
+          "ticker": "FABXX"
         }
       ],
       "is_retail": true,
@@ -3618,8 +3622,8 @@
       "registrant_name": "Fidelity California Municipal Trust II",
       "seeks_stable_price": true,
       "series_id": "S000005493",
-      "source_filing": "0000035402-26-006957",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/878662/000003540226006957/primary_doc.xml",
+      "source_filing": "0000035402-26-007798",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/878662/000003540226007798/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -3650,7 +3654,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -3680,12 +3684,12 @@
       "registrant_name": "Wilmington Funds",
       "seeks_stable_price": true,
       "series_id": "S000005649",
-      "source_filing": "0001193125-26-450849",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/830744/000119312526450849/primary_doc.xml",
+      "source_filing": "0001193125-26-489268",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/830744/000119312526489268/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -3715,8 +3719,8 @@
       "registrant_name": "Wilmington Funds",
       "seeks_stable_price": true,
       "series_id": "S000005650",
-      "source_filing": "0001193125-26-450850",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/830744/000119312526450850/primary_doc.xml",
+      "source_filing": "0001193125-26-489270",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/830744/000119312526489270/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -3785,7 +3789,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Single State",
       "classes": [
         {
@@ -3793,12 +3797,12 @@
           "ticker": "FSJXX"
         },
         {
-          "class_id": "C000238265",
-          "ticker": "FAYXX"
-        },
-        {
           "class_id": "C000047920",
           "ticker": "FSKXX"
+        },
+        {
+          "class_id": "C000238265",
+          "ticker": "FAYXX"
         }
       ],
       "is_retail": true,
@@ -3807,12 +3811,12 @@
       "registrant_name": "Fidelity Court Street Trust II",
       "seeks_stable_price": true,
       "series_id": "S000006052",
-      "source_filing": "0000035402-26-006948",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/880709/000003540226006948/primary_doc.xml",
+      "source_filing": "0000035402-26-007783",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/880709/000003540226007783/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -3838,12 +3842,12 @@
       "registrant_name": "Deutsche DWS Money Funds",
       "seeks_stable_price": true,
       "series_id": "S000006073",
-      "source_filing": "0001410368-26-110995",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/55189/000141036826110995/primary_doc.xml",
+      "source_filing": "0001410368-26-127657",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/55189/000141036826127657/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -3857,8 +3861,8 @@
       "registrant_name": "Deutsche DWS Money Market Trust",
       "seeks_stable_price": true,
       "series_id": "S000006076",
-      "source_filing": "0001410368-26-110993",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/703642/000141036826110993/primary_doc.xml",
+      "source_filing": "0001410368-26-127655",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/703642/000141036826127655/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -3879,7 +3883,7 @@
         },
         {
           "class_id": "C000017193",
-          "ticker": "PTBXX"
+          "ticker": null
         }
       ],
       "is_retail": true,
@@ -3893,7 +3897,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -3907,12 +3911,12 @@
       "registrant_name": "Deutsche DWS Variable Series II",
       "seeks_stable_price": true,
       "series_id": "S000006258",
-      "source_filing": "0001410368-26-110994",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/810573/000141036826110994/primary_doc.xml",
+      "source_filing": "0001410368-26-127656",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/810573/000141036826127656/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -3938,12 +3942,12 @@
       "registrant_name": "Cash Account Trust",
       "seeks_stable_price": true,
       "series_id": "S000006301",
-      "source_filing": "0001410368-26-110992",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/858372/000141036826110992/primary_doc.xml",
+      "source_filing": "0001410368-26-127653",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/858372/000141036826127653/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
@@ -3977,12 +3981,12 @@
       "registrant_name": "Cash Account Trust",
       "seeks_stable_price": true,
       "series_id": "S000006303",
-      "source_filing": "0001410368-26-110991",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/858372/000141036826110991/primary_doc.xml",
+      "source_filing": "0001410368-26-127654",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/858372/000141036826127654/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -4008,8 +4012,8 @@
       "registrant_name": "Investors Cash Trust",
       "seeks_stable_price": true,
       "series_id": "S000006308",
-      "source_filing": "0001410368-26-110998",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/863209/000141036826110998/primary_doc.xml",
+      "source_filing": "0001410368-26-127663",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/863209/000141036826127663/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -4032,7 +4036,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -4046,8 +4050,8 @@
       "registrant_name": "Schwab Annuity Portfolios",
       "seeks_stable_price": true,
       "series_id": "S000006545",
-      "source_filing": "0001410368-26-111022",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/918266/000141036826111022/primary_doc.xml",
+      "source_filing": "0001410368-26-127718",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/918266/000141036826127718/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -4279,7 +4283,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -4309,41 +4313,41 @@
       "registrant_name": "NYLIM FUNDS",
       "seeks_stable_price": true,
       "series_id": "S000006897",
-      "source_filing": "0002071691-26-025506",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/787441/000207169126025506/primary_doc.xml",
+      "source_filing": "0002071691-26-029369",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/787441/000207169126029369/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
+          "class_id": "C000019230",
+          "ticker": "SPAXX"
+        },
+        {
           "class_id": "C000154303",
           "ticker": "FZAXX"
+        },
+        {
+          "class_id": "C000154304",
+          "ticker": "FZBXX"
         },
         {
           "class_id": "C000154305",
           "ticker": "FZCXX"
         },
         {
-          "class_id": "C000232685",
-          "ticker": "FZSXX"
-        },
-        {
-          "class_id": "C000019230",
-          "ticker": "SPAXX"
+          "class_id": "C000190683",
+          "ticker": "FZGXX"
         },
         {
           "class_id": "C000198393",
           "ticker": "FNBXX"
         },
         {
-          "class_id": "C000190683",
-          "ticker": "FZGXX"
-        },
-        {
-          "class_id": "C000154304",
-          "ticker": "FZBXX"
+          "class_id": "C000232685",
+          "ticker": "FZSXX"
         }
       ],
       "is_retail": false,
@@ -4352,21 +4356,21 @@
       "registrant_name": "Fidelity Hereford Street Trust",
       "seeks_stable_price": true,
       "series_id": "S000007051",
-      "source_filing": "0000035402-26-006937",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/917286/000003540226006937/primary_doc.xml",
+      "source_filing": "0000035402-26-007792",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/917286/000003540226007792/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
-          "class_id": "C000154306",
-          "ticker": "FZDXX"
-        },
-        {
           "class_id": "C000019231",
           "ticker": "SPRXX"
+        },
+        {
+          "class_id": "C000154306",
+          "ticker": "FZDXX"
         }
       ],
       "is_retail": true,
@@ -4375,21 +4379,21 @@
       "registrant_name": "Fidelity Hereford Street Trust",
       "seeks_stable_price": true,
       "series_id": "S000007052",
-      "source_filing": "0000035402-26-006951",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/917286/000003540226006951/primary_doc.xml",
+      "source_filing": "0000035402-26-007801",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/917286/000003540226007801/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
-          "class_id": "C000257340",
-          "ticker": "FYIXX"
-        },
-        {
           "class_id": "C000019232",
           "ticker": "FDLXX"
+        },
+        {
+          "class_id": "C000257340",
+          "ticker": "FYIXX"
         }
       ],
       "is_retail": false,
@@ -4398,8 +4402,8 @@
       "registrant_name": "Fidelity Hereford Street Trust",
       "seeks_stable_price": true,
       "series_id": "S000007053",
-      "source_filing": "0000035402-26-006935",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/917286/000003540226006935/primary_doc.xml",
+      "source_filing": "0000035402-26-007794",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/917286/000003540226007794/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -4426,7 +4430,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Single State",
       "classes": [
         {
@@ -4434,12 +4438,12 @@
           "ticker": "FMSXX"
         },
         {
-          "class_id": "C000238262",
-          "ticker": "FAUXX"
-        },
-        {
           "class_id": "C000047913",
           "ticker": "FMAXX"
+        },
+        {
+          "class_id": "C000238262",
+          "ticker": "FAUXX"
         }
       ],
       "is_retail": true,
@@ -4448,12 +4452,12 @@
       "registrant_name": "Fidelity Massachusetts Municipal Trust",
       "seeks_stable_price": true,
       "series_id": "S000007113",
-      "source_filing": "0000035402-26-006946",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/357057/000003540226006946/primary_doc.xml",
+      "source_filing": "0000035402-26-007796",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/357057/000003540226007796/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Single State",
       "classes": [
         {
@@ -4461,12 +4465,12 @@
           "ticker": "FSNXX"
         },
         {
-          "class_id": "C000238264",
-          "ticker": "FAWXX"
-        },
-        {
           "class_id": "C000047915",
           "ticker": "FNKXX"
+        },
+        {
+          "class_id": "C000238264",
+          "ticker": "FAWXX"
         }
       ],
       "is_retail": true,
@@ -4475,12 +4479,12 @@
       "registrant_name": "Fidelity New York Municipal Trust II",
       "seeks_stable_price": true,
       "series_id": "S000007146",
-      "source_filing": "0000035402-26-006933",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/878663/000003540226006933/primary_doc.xml",
+      "source_filing": "0000035402-26-007802",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/878663/000003540226007802/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -4494,12 +4498,12 @@
       "registrant_name": "Fidelity Phillips Street Trust",
       "seeks_stable_price": true,
       "series_id": "S000007149",
-      "source_filing": "0000035402-26-006947",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/278001/000003540226006947/primary_doc.xml",
+      "source_filing": "0000035402-26-007780",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/278001/000003540226007780/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -4513,12 +4517,12 @@
       "registrant_name": "Fidelity Revere Street Trust",
       "seeks_stable_price": false,
       "series_id": "S000007179",
-      "source_filing": "0000035402-26-006934",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1022695/000003540226006934/primary_doc.xml",
+      "source_filing": "0000035402-26-007795",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1022695/000003540226007795/primary_doc.xml",
       "stable_price_per_share": null
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
@@ -4532,12 +4536,12 @@
       "registrant_name": "Fidelity Revere Street Trust",
       "seeks_stable_price": false,
       "series_id": "S000007180",
-      "source_filing": "0000035402-26-006938",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1022695/000003540226006938/primary_doc.xml",
+      "source_filing": "0000035402-26-007793",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1022695/000003540226007793/primary_doc.xml",
       "stable_price_per_share": null
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -4551,12 +4555,12 @@
       "registrant_name": "Fidelity Revere Street Trust",
       "seeks_stable_price": false,
       "series_id": "S000007181",
-      "source_filing": "0000035402-26-006958",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1022695/000003540226006958/primary_doc.xml",
+      "source_filing": "0000035402-26-007785",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1022695/000003540226007785/primary_doc.xml",
       "stable_price_per_share": null
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
@@ -4570,8 +4574,8 @@
       "registrant_name": "Fidelity Revere Street Trust",
       "seeks_stable_price": false,
       "series_id": "S000007182",
-      "source_filing": "0000035402-26-006954",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1022695/000003540226006954/primary_doc.xml",
+      "source_filing": "0000035402-26-007790",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1022695/000003540226007790/primary_doc.xml",
       "stable_price_per_share": null
     },
     {
@@ -4594,7 +4598,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -4640,12 +4644,12 @@
       "registrant_name": "Allspring Funds Trust",
       "seeks_stable_price": true,
       "series_id": "S000007421",
-      "source_filing": "0001410368-26-110970",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1081400/000141036826110970/primary_doc.xml",
+      "source_filing": "0001410368-26-127579",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1081400/000141036826127579/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -4671,12 +4675,12 @@
       "registrant_name": "Allspring Funds Trust",
       "seeks_stable_price": true,
       "series_id": "S000007425",
-      "source_filing": "0001410368-26-110967",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1081400/000141036826110967/primary_doc.xml",
+      "source_filing": "0001410368-26-127578",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1081400/000141036826127578/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -4718,12 +4722,12 @@
       "registrant_name": "Allspring Funds Trust",
       "seeks_stable_price": true,
       "series_id": "S000007432",
-      "source_filing": "0001410368-26-110966",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1081400/000141036826110966/primary_doc.xml",
+      "source_filing": "0001410368-26-127576",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1081400/000141036826127576/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
@@ -4749,12 +4753,12 @@
       "registrant_name": "Allspring Funds Trust",
       "seeks_stable_price": true,
       "series_id": "S000007436",
-      "source_filing": "0001410368-26-110968",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1081400/000141036826110968/primary_doc.xml",
+      "source_filing": "0001410368-26-127577",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1081400/000141036826127577/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -4792,8 +4796,8 @@
       "registrant_name": "Allspring Funds Trust",
       "seeks_stable_price": true,
       "series_id": "S000007440",
-      "source_filing": "0001410368-26-110969",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1081400/000141036826110969/primary_doc.xml",
+      "source_filing": "0001410368-26-127575",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1081400/000141036826127575/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -4816,7 +4820,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
@@ -4830,29 +4834,29 @@
       "registrant_name": "Fidelity Union Street Trust II",
       "seeks_stable_price": true,
       "series_id": "S000007502",
-      "source_filing": "0000035402-26-006952",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/880797/000003540226006952/primary_doc.xml",
+      "source_filing": "0000035402-26-007791",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/880797/000003540226007791/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
-        {
-          "class_id": "C000020481",
-          "ticker": "FMOXX"
-        },
         {
           "class_id": "C000020479",
           "ticker": "FERXX"
         },
         {
-          "class_id": "C000154297",
-          "ticker": "FZEXX"
-        },
-        {
           "class_id": "C000020480",
           "ticker": "FDEXX"
+        },
+        {
+          "class_id": "C000020481",
+          "ticker": "FMOXX"
+        },
+        {
+          "class_id": "C000154297",
+          "ticker": "FZEXX"
         }
       ],
       "is_retail": true,
@@ -4861,12 +4865,12 @@
       "registrant_name": "Fidelity Newbury Street Trust",
       "seeks_stable_price": true,
       "series_id": "S000007504",
-      "source_filing": "0000035402-26-006943",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/704207/000003540226006943/primary_doc.xml",
+      "source_filing": "0000035402-26-007781",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/704207/000003540226007781/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -4878,12 +4882,12 @@
           "ticker": "FSRXX"
         },
         {
-          "class_id": "C000154298",
-          "ticker": "FZFXX"
-        },
-        {
           "class_id": "C000020485",
           "ticker": "FDUXX"
+        },
+        {
+          "class_id": "C000154298",
+          "ticker": "FZFXX"
         }
       ],
       "is_retail": false,
@@ -4892,12 +4896,12 @@
       "registrant_name": "Fidelity Newbury Street Trust",
       "seeks_stable_price": true,
       "series_id": "S000007505",
-      "source_filing": "0000035402-26-006944",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/704207/000003540226006944/primary_doc.xml",
+      "source_filing": "0000035402-26-007777",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/704207/000003540226007777/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -4911,8 +4915,8 @@
       "registrant_name": "The North Carolina Capital Management Trust",
       "seeks_stable_price": true,
       "series_id": "S000007506",
-      "source_filing": "0000035402-26-006939",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/702149/000003540226006939/primary_doc.xml",
+      "source_filing": "0000035402-26-007784",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/702149/000003540226007784/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -4982,7 +4986,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -5004,8 +5008,8 @@
       "registrant_name": "John Hancock Variable Insurance Trust",
       "seeks_stable_price": true,
       "series_id": "S000008290",
-      "source_filing": "0001193125-26-449038",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/756913/000119312526449038/primary_doc.xml",
+      "source_filing": "0001193125-26-489128",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/756913/000119312526489128/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -5040,7 +5044,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -5062,12 +5066,12 @@
       "registrant_name": "Legg Mason Partners Institutional Trust",
       "seeks_stable_price": false,
       "series_id": "S000008908",
-      "source_filing": "0001193125-26-451616",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/889512/000119312526451616/primary_doc.xml",
+      "source_filing": "0001193125-26-489499",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/889512/000119312526489499/primary_doc.xml",
       "stable_price_per_share": 0.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
@@ -5089,12 +5093,12 @@
       "registrant_name": "Legg Mason Partners Institutional Trust",
       "seeks_stable_price": true,
       "series_id": "S000008909",
-      "source_filing": "0001193125-26-451620",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/889512/000119312526451620/primary_doc.xml",
+      "source_filing": "0001193125-26-489490",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/889512/000119312526489490/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -5120,8 +5124,8 @@
       "registrant_name": "Legg Mason Partners Institutional Trust",
       "seeks_stable_price": true,
       "series_id": "S000008910",
-      "source_filing": "0001193125-26-451618",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/889512/000119312526451618/primary_doc.xml",
+      "source_filing": "0001193125-26-489489",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/889512/000119312526489489/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -5183,7 +5187,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -5197,12 +5201,12 @@
       "registrant_name": "Government Cash Management Portfolio",
       "seeks_stable_price": true,
       "series_id": "S000009009",
-      "source_filing": "0001410368-26-110996",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/862064/000141036826110996/primary_doc.xml",
+      "source_filing": "0001410368-26-127661",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/862064/000141036826127661/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -5220,12 +5224,12 @@
       "registrant_name": "Edward Jones Money Market Fund",
       "seeks_stable_price": true,
       "series_id": "S000009066",
-      "source_filing": "0001193125-26-451215",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/314650/000119312526451215/primary_doc.xml",
+      "source_filing": "0001193125-26-489466",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/314650/000119312526489466/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -5243,12 +5247,12 @@
       "registrant_name": "EQ ADVISORS TRUST",
       "seeks_stable_price": true,
       "series_id": "S000009193",
-      "source_filing": "0002071691-26-025483",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1027263/000207169126025483/primary_doc.xml",
+      "source_filing": "0002071691-26-029375",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1027263/000207169126029375/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -5326,12 +5330,12 @@
       "registrant_name": "Goldman Sachs Trust",
       "seeks_stable_price": true,
       "series_id": "S000009242",
-      "source_filing": "0001193125-26-451758",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526451758/primary_doc.xml",
+      "source_filing": "0001193125-26-489604",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526489604/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -5373,12 +5377,12 @@
       "registrant_name": "Goldman Sachs Trust",
       "seeks_stable_price": true,
       "series_id": "S000009243",
-      "source_filing": "0001193125-26-451757",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526451757/primary_doc.xml",
+      "source_filing": "0001193125-26-489603",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526489603/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
@@ -5412,12 +5416,12 @@
       "registrant_name": "Goldman Sachs Trust",
       "seeks_stable_price": true,
       "series_id": "S000009244",
-      "source_filing": "0001193125-26-451762",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526451762/primary_doc.xml",
+      "source_filing": "0001193125-26-489607",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526489607/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -5463,12 +5467,12 @@
       "registrant_name": "Goldman Sachs Trust",
       "seeks_stable_price": true,
       "series_id": "S000009260",
-      "source_filing": "0001193125-26-451766",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526451766/primary_doc.xml",
+      "source_filing": "0001193125-26-489611",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526489611/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -5526,12 +5530,12 @@
       "registrant_name": "Goldman Sachs Trust",
       "seeks_stable_price": true,
       "series_id": "S000009261",
-      "source_filing": "0001193125-26-451755",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526451755/primary_doc.xml",
+      "source_filing": "0001193125-26-489602",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526489602/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -5549,8 +5553,8 @@
       "registrant_name": "Goldman Sachs Variable Insurance Trust",
       "seeks_stable_price": true,
       "series_id": "S000009354",
-      "source_filing": "0001193125-26-451746",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1046292/000119312526451746/primary_doc.xml",
+      "source_filing": "0001193125-26-489598",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1046292/000119312526489598/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -5573,7 +5577,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -5587,12 +5591,12 @@
       "registrant_name": "NYLIM VP FUNDS TRUST",
       "seeks_stable_price": true,
       "series_id": "S000009447",
-      "source_filing": "0002071691-26-025505",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/887340/000207169126025505/primary_doc.xml",
+      "source_filing": "0002071691-26-029368",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/887340/000207169126029368/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -5618,12 +5622,12 @@
       "registrant_name": "Federated Hermes Money Market Obligations Trust",
       "seeks_stable_price": true,
       "series_id": "S000009529",
-      "source_filing": "0001193125-26-451058",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526451058/primary_doc.xml",
+      "source_filing": "0001193125-26-489084",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526489084/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
@@ -5641,12 +5645,12 @@
       "registrant_name": "Federated Hermes Money Market Obligations Trust",
       "seeks_stable_price": false,
       "series_id": "S000009533",
-      "source_filing": "0001193125-26-451057",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526451057/primary_doc.xml",
+      "source_filing": "0001193125-26-489079",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526489079/primary_doc.xml",
       "stable_price_per_share": null
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -5700,12 +5704,12 @@
       "registrant_name": "Federated Hermes Money Market Obligations Trust",
       "seeks_stable_price": true,
       "series_id": "S000009536",
-      "source_filing": "0001193125-26-451101",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526451101/primary_doc.xml",
+      "source_filing": "0001193125-26-489081",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526489081/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -5727,12 +5731,12 @@
       "registrant_name": "Federated Hermes Money Market Obligations Trust",
       "seeks_stable_price": true,
       "series_id": "S000009537",
-      "source_filing": "0001193125-26-451055",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526451055/primary_doc.xml",
+      "source_filing": "0001193125-26-489089",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526489089/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Single State",
       "classes": [
         {
@@ -5762,12 +5766,12 @@
       "registrant_name": "Federated Hermes Money Market Obligations Trust",
       "seeks_stable_price": true,
       "series_id": "S000009544",
-      "source_filing": "0001193125-26-451060",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526451060/primary_doc.xml",
+      "source_filing": "0001193125-26-489086",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526489086/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -5781,12 +5785,12 @@
       "registrant_name": "Federated Hermes Money Market Obligations Trust",
       "seeks_stable_price": true,
       "series_id": "S000009546",
-      "source_filing": "0001193125-26-451191",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526451191/primary_doc.xml",
+      "source_filing": "0001193125-26-489069",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526489069/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
@@ -5824,12 +5828,12 @@
       "registrant_name": "Federated Hermes Money Market Obligations Trust",
       "seeks_stable_price": true,
       "series_id": "S000009558",
-      "source_filing": "0001193125-26-451054",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526451054/primary_doc.xml",
+      "source_filing": "0001193125-26-489068",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526489068/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Single State",
       "classes": [
         {
@@ -5855,12 +5859,12 @@
       "registrant_name": "Federated Hermes Money Market Obligations Trust",
       "seeks_stable_price": true,
       "series_id": "S000009560",
-      "source_filing": "0001193125-26-451052",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526451052/primary_doc.xml",
+      "source_filing": "0001193125-26-489076",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526489076/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -5906,12 +5910,12 @@
       "registrant_name": "Federated Hermes Money Market Obligations Trust",
       "seeks_stable_price": true,
       "series_id": "S000009571",
-      "source_filing": "0001193125-26-451195",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526451195/primary_doc.xml",
+      "source_filing": "0001193125-26-489067",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526489067/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -5929,12 +5933,12 @@
       "registrant_name": "Federated Hermes Money Market Obligations Trust",
       "seeks_stable_price": false,
       "series_id": "S000009574",
-      "source_filing": "0001193125-26-451189",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526451189/primary_doc.xml",
+      "source_filing": "0001193125-26-489065",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526489065/primary_doc.xml",
       "stable_price_per_share": null
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
@@ -5956,12 +5960,12 @@
       "registrant_name": "Federated Hermes Money Market Obligations Trust",
       "seeks_stable_price": true,
       "series_id": "S000009577",
-      "source_filing": "0001193125-26-451099",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526451099/primary_doc.xml",
+      "source_filing": "0001193125-26-489074",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526489074/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6011,12 +6015,12 @@
       "registrant_name": "Federated Hermes Money Market Obligations Trust",
       "seeks_stable_price": true,
       "series_id": "S000009578",
-      "source_filing": "0001193125-26-451093",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526451093/primary_doc.xml",
+      "source_filing": "0001193125-26-489075",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526489075/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6046,12 +6050,12 @@
       "registrant_name": "Federated Hermes Money Market Obligations Trust",
       "seeks_stable_price": true,
       "series_id": "S000009579",
-      "source_filing": "0001193125-26-451086",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526451086/primary_doc.xml",
+      "source_filing": "0001193125-26-489073",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526489073/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6089,12 +6093,12 @@
       "registrant_name": "Federated Hermes Money Market Obligations Trust",
       "seeks_stable_price": true,
       "series_id": "S000009580",
-      "source_filing": "0001193125-26-451156",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526451156/primary_doc.xml",
+      "source_filing": "0001193125-26-489071",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526489071/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6108,12 +6112,12 @@
       "registrant_name": "Federated Hermes Insurance Series",
       "seeks_stable_price": true,
       "series_id": "S000009743",
-      "source_filing": "0001193125-26-451056",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/912577/000119312526451056/primary_doc.xml",
+      "source_filing": "0001193125-26-489078",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/912577/000119312526489078/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6127,8 +6131,8 @@
       "registrant_name": "State Street Navigator Securities Lending Trust",
       "seeks_stable_price": true,
       "series_id": "S000009767",
-      "source_filing": "0001410368-26-111018",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1011008/000141036826111018/primary_doc.xml",
+      "source_filing": "0001410368-26-127642",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1011008/000141036826127642/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -6151,7 +6155,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6177,12 +6181,12 @@
       "registrant_name": "Janus Investment Fund",
       "seeks_stable_price": true,
       "series_id": "S000010466",
-      "source_filing": "0002071691-26-025512",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/277751/000207169126025512/primary_doc.xml",
+      "source_filing": "0002071691-26-029372",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/277751/000207169126029372/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -6200,12 +6204,12 @@
       "registrant_name": "Janus Investment Fund",
       "seeks_stable_price": true,
       "series_id": "S000010472",
-      "source_filing": "0002071691-26-025513",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/277751/000207169126025513/primary_doc.xml",
+      "source_filing": "0002071691-26-029373",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/277751/000207169126029373/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6219,12 +6223,12 @@
       "registrant_name": "HOMESTEAD FUNDS, INC.",
       "seeks_stable_price": true,
       "series_id": "S000010524",
-      "source_filing": "0001410368-26-110980",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/865733/000141036826110980/primary_doc.xml",
+      "source_filing": "0001410368-26-127508",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/865733/000141036826127508/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6238,12 +6242,12 @@
       "registrant_name": "STATE STREET MASTER FUNDS",
       "seeks_stable_price": false,
       "series_id": "S000010686",
-      "source_filing": "0001410368-26-111021",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1094885/000141036826111021/primary_doc.xml",
+      "source_filing": "0001410368-26-127660",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1094885/000141036826127660/primary_doc.xml",
       "stable_price_per_share": 0.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6309,8 +6313,8 @@
       "registrant_name": "STATE STREET INSTITUTIONAL INVESTMENT TRUST",
       "seeks_stable_price": true,
       "series_id": "S000010701",
-      "source_filing": "0001410368-26-111012",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826111012/primary_doc.xml",
+      "source_filing": "0001410368-26-127650",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826127650/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -6360,7 +6364,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6374,12 +6378,12 @@
       "registrant_name": "Elfun Government Money Market Fund",
       "seeks_stable_price": true,
       "series_id": "S000011834",
-      "source_filing": "0001410368-26-111033",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/855630/000141036826111033/primary_doc.xml",
+      "source_filing": "0001410368-26-127664",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/855630/000141036826127664/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6421,8 +6425,8 @@
       "registrant_name": "AllianceBernstein Fixed Income Shares",
       "seeks_stable_price": true,
       "series_id": "S000011990",
-      "source_filing": "0001410368-26-110984",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/862021/000141036826110984/primary_doc.xml",
+      "source_filing": "0001410368-26-127521",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/862021/000141036826127521/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -6483,7 +6487,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6501,12 +6505,12 @@
       "registrant_name": "BBH Trust",
       "seeks_stable_price": true,
       "series_id": "S000015108",
-      "source_filing": "0001003715-26-004034",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1342947/000100371526004034/primary_doc.xml",
+      "source_filing": "0001003715-26-004451",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1342947/000100371526004451/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6515,17 +6519,17 @@
         }
       ],
       "is_retail": false,
-      "name": "The United States TreasuryTrust",
+      "name": "The United States Treasury Trust",
       "registrant_cik": "0000778206",
       "registrant_name": "SHELTON FUNDS",
       "seeks_stable_price": true,
       "series_id": "S000016030",
-      "source_filing": "0001999371-26-024567",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/778206/000199937126024567/primary_doc.xml",
+      "source_filing": "0001999371-26-027146",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/778206/000199937126027146/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6543,12 +6547,12 @@
       "registrant_name": "Legg Mason Partners Money Market Trust",
       "seeks_stable_price": true,
       "series_id": "S000016623",
-      "source_filing": "0001193125-26-451614",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/747576/000119312526451614/primary_doc.xml",
+      "source_filing": "0001193125-26-489483",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/747576/000119312526489483/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6574,20 +6578,16 @@
       "registrant_name": "Legg Mason Partners Institutional Trust",
       "seeks_stable_price": true,
       "series_id": "S000016858",
-      "source_filing": "0001193125-26-451615",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/889512/000119312526451615/primary_doc.xml",
+      "source_filing": "0001193125-26-489484",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/889512/000119312526489484/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
-          "class_id": "C000048776",
-          "ticker": null
-        },
-        {
-          "class_id": "C000048775",
+          "class_id": "C000048773",
           "ticker": null
         },
         {
@@ -6595,7 +6595,11 @@
           "ticker": null
         },
         {
-          "class_id": "C000048773",
+          "class_id": "C000048775",
+          "ticker": null
+        },
+        {
+          "class_id": "C000048776",
           "ticker": null
         }
       ],
@@ -6605,12 +6609,12 @@
       "registrant_name": "Variable Insurance Products Fund V",
       "seeks_stable_price": true,
       "series_id": "S000017648",
-      "source_filing": "0000035402-26-006956",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/823535/000003540226006956/primary_doc.xml",
+      "source_filing": "0000035402-26-007778",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/823535/000003540226007778/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -6624,12 +6628,12 @@
       "registrant_name": "MFS INSTITUTIONAL MONEY MARKET PORTFOLIO, A SERIES OF THE MFS SERIES TRUST XIV",
       "seeks_stable_price": false,
       "series_id": "S000017728",
-      "source_filing": "0002071691-26-025471",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1392417/000207169126025471/primary_doc.xml",
+      "source_filing": "0002071691-26-029352",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1392417/000207169126029352/primary_doc.xml",
       "stable_price_per_share": null
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -6643,12 +6647,12 @@
       "registrant_name": "Master Portfolio Trust",
       "seeks_stable_price": false,
       "series_id": "S000018041",
-      "source_filing": "0001193125-26-451610",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1140869/000119312526451610/primary_doc.xml",
+      "source_filing": "0001193125-26-489479",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1140869/000119312526489479/primary_doc.xml",
       "stable_price_per_share": 0.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6662,12 +6666,12 @@
       "registrant_name": "Master Portfolio Trust",
       "seeks_stable_price": false,
       "series_id": "S000018042",
-      "source_filing": "0001193125-26-451613",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1140869/000119312526451613/primary_doc.xml",
+      "source_filing": "0001193125-26-489482",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1140869/000119312526489482/primary_doc.xml",
       "stable_price_per_share": 0.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6681,12 +6685,12 @@
       "registrant_name": "UBS Series Funds",
       "seeks_stable_price": true,
       "series_id": "S000018677",
-      "source_filing": "0001410368-26-111073",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826111073/primary_doc.xml",
+      "source_filing": "0001410368-26-127597",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826127597/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6740,12 +6744,12 @@
       "registrant_name": "STATE STREET INSTITUTIONAL INVESTMENT TRUST",
       "seeks_stable_price": true,
       "series_id": "S000019117",
-      "source_filing": "0001410368-26-111013",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826111013/primary_doc.xml",
+      "source_filing": "0001410368-26-127652",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826127652/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6803,12 +6807,12 @@
       "registrant_name": "STATE STREET INSTITUTIONAL INVESTMENT TRUST",
       "seeks_stable_price": true,
       "series_id": "S000019118",
-      "source_filing": "0001410368-26-111017",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826111017/primary_doc.xml",
+      "source_filing": "0001410368-26-127648",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826127648/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6822,12 +6826,12 @@
       "registrant_name": "Master Trust",
       "seeks_stable_price": true,
       "series_id": "S000019503",
-      "source_filing": "0001410368-26-111070",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1403166/000141036826111070/primary_doc.xml",
+      "source_filing": "0001410368-26-127586",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1403166/000141036826127586/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6849,12 +6853,12 @@
       "registrant_name": "Columbia Funds Variable Series Trust II",
       "seeks_stable_price": true,
       "series_id": "S000019849",
-      "source_filing": "0001410368-26-110972",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1413032/000141036826110972/primary_doc.xml",
+      "source_filing": "0001410368-26-127506",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1413032/000141036826127506/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6868,12 +6872,12 @@
       "registrant_name": "STATE STREET MASTER FUNDS",
       "seeks_stable_price": false,
       "series_id": "S000019933",
-      "source_filing": "0001410368-26-111019",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1094885/000141036826111019/primary_doc.xml",
+      "source_filing": "0001410368-26-127659",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1094885/000141036826127659/primary_doc.xml",
       "stable_price_per_share": 0.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6887,8 +6891,8 @@
       "registrant_name": "STATE STREET MASTER FUNDS",
       "seeks_stable_price": false,
       "series_id": "S000019934",
-      "source_filing": "0001410368-26-111020",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1094885/000141036826111020/primary_doc.xml",
+      "source_filing": "0001410368-26-127658",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1094885/000141036826127658/primary_doc.xml",
       "stable_price_per_share": 0.0
     },
     {
@@ -6942,7 +6946,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -6972,12 +6976,12 @@
       "registrant_name": "Northern Institutional Funds",
       "seeks_stable_price": true,
       "series_id": "S000023949",
-      "source_filing": "0002066578-26-003598",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/710124/000206657826003598/primary_doc.xml",
+      "source_filing": "0002066578-26-004417",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/710124/000206657826004417/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7011,12 +7015,12 @@
       "registrant_name": "PIMCO Funds",
       "seeks_stable_price": true,
       "series_id": "S000024337",
-      "source_filing": "0001410368-26-110982",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000141036826110982/primary_doc.xml",
+      "source_filing": "0001410368-26-127526",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000141036826127526/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7130,12 +7134,12 @@
       "registrant_name": "American Funds U.S. Government Money Market Fund",
       "seeks_stable_price": true,
       "series_id": "S000025394",
-      "source_filing": "0001193125-26-451341",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1454975/000119312526451341/primary_doc.xml",
+      "source_filing": "0001193125-26-489140",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1454975/000119312526489140/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7149,12 +7153,12 @@
       "registrant_name": "Master Portfolio Trust",
       "seeks_stable_price": false,
       "series_id": "S000025611",
-      "source_filing": "0001193125-26-451609",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1140869/000119312526451609/primary_doc.xml",
+      "source_filing": "0001193125-26-489478",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1140869/000119312526489478/primary_doc.xml",
       "stable_price_per_share": 0.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7168,12 +7172,12 @@
       "registrant_name": "Investors Cash Trust",
       "seeks_stable_price": true,
       "series_id": "S000027049",
-      "source_filing": "0001410368-26-110997",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/863209/000141036826110997/primary_doc.xml",
+      "source_filing": "0001410368-26-127662",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/863209/000141036826127662/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7199,12 +7203,12 @@
       "registrant_name": "Columbia Funds Series Trust II",
       "seeks_stable_price": true,
       "series_id": "S000031364",
-      "source_filing": "0001193125-26-450937",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1352280/000119312526450937/primary_doc.xml",
+      "source_filing": "0001193125-26-488824",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1352280/000119312526488824/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -7218,12 +7222,12 @@
       "registrant_name": "Columbia Funds Series Trust II",
       "seeks_stable_price": false,
       "series_id": "S000032449",
-      "source_filing": "0001193125-26-450935",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1352280/000119312526450935/primary_doc.xml",
+      "source_filing": "0001193125-26-488822",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1352280/000119312526488822/primary_doc.xml",
       "stable_price_per_share": 0.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7241,12 +7245,12 @@
       "registrant_name": "Charles Schwab Family of Funds",
       "seeks_stable_price": true,
       "series_id": "S000036659",
-      "source_filing": "0001410368-26-111027",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/857156/000141036826111027/primary_doc.xml",
+      "source_filing": "0001410368-26-127721",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/857156/000141036826127721/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7268,12 +7272,12 @@
       "registrant_name": "Legg Mason Partners Institutional Trust",
       "seeks_stable_price": true,
       "series_id": "S000041891",
-      "source_filing": "0001193125-26-451617",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/889512/000119312526451617/primary_doc.xml",
+      "source_filing": "0001193125-26-489488",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/889512/000119312526489488/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7287,12 +7291,12 @@
       "registrant_name": "Master Portfolio Trust",
       "seeks_stable_price": false,
       "series_id": "S000042914",
-      "source_filing": "0001193125-26-451612",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1140869/000119312526451612/primary_doc.xml",
+      "source_filing": "0001193125-26-489480",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1140869/000119312526489480/primary_doc.xml",
       "stable_price_per_share": 0.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7310,12 +7314,12 @@
       "registrant_name": "FundVantage Trust",
       "seeks_stable_price": false,
       "series_id": "S000044713",
-      "source_filing": "0001193125-26-448710",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1388485/000119312526448710/primary_doc.xml",
+      "source_filing": "0001193125-26-489237",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1388485/000119312526489237/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7329,12 +7333,12 @@
       "registrant_name": "John Hancock Collateral Trust",
       "seeks_stable_price": false,
       "series_id": "S000048934",
-      "source_filing": "0001193125-26-449040",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1631942/000119312526449040/primary_doc.xml",
+      "source_filing": "0001193125-26-489131",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1631942/000119312526489131/primary_doc.xml",
       "stable_price_per_share": 0.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7372,12 +7376,12 @@
       "registrant_name": "Goldman Sachs Trust",
       "seeks_stable_price": true,
       "series_id": "S000051190",
-      "source_filing": "0001193125-26-451768",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526451768/primary_doc.xml",
+      "source_filing": "0001193125-26-489620",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526489620/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -7415,12 +7419,12 @@
       "registrant_name": "Goldman Sachs Trust",
       "seeks_stable_price": true,
       "series_id": "S000051191",
-      "source_filing": "0001193125-26-451769",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526451769/primary_doc.xml",
+      "source_filing": "0001193125-26-489621",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526489621/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -7434,12 +7438,12 @@
       "registrant_name": "UBS Series Funds",
       "seeks_stable_price": true,
       "series_id": "S000052306",
-      "source_filing": "0001410368-26-111078",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826111078/primary_doc.xml",
+      "source_filing": "0001410368-26-127600",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826127600/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -7453,8 +7457,8 @@
       "registrant_name": "UBS Series Funds",
       "seeks_stable_price": true,
       "series_id": "S000052307",
-      "source_filing": "0001410368-26-111075",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826111075/primary_doc.xml",
+      "source_filing": "0001410368-26-127599",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826127599/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -7497,7 +7501,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7511,12 +7515,12 @@
       "registrant_name": "UBS Series Funds",
       "seeks_stable_price": true,
       "series_id": "S000053131",
-      "source_filing": "0001410368-26-111080",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826111080/primary_doc.xml",
+      "source_filing": "0001410368-26-127592",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826127592/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7530,12 +7534,12 @@
       "registrant_name": "UBS Series Funds",
       "seeks_stable_price": true,
       "series_id": "S000053132",
-      "source_filing": "0001410368-26-111083",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826111083/primary_doc.xml",
+      "source_filing": "0001410368-26-127595",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826127595/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7549,12 +7553,12 @@
       "registrant_name": "UBS Series Funds",
       "seeks_stable_price": true,
       "series_id": "S000053134",
-      "source_filing": "0001410368-26-111074",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826111074/primary_doc.xml",
+      "source_filing": "0001410368-26-127591",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826127591/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -7568,12 +7572,12 @@
       "registrant_name": "Master Trust",
       "seeks_stable_price": true,
       "series_id": "S000053209",
-      "source_filing": "0001410368-26-111072",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1403166/000141036826111072/primary_doc.xml",
+      "source_filing": "0001410368-26-127589",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1403166/000141036826127589/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7587,12 +7591,12 @@
       "registrant_name": "Fidelity Salem Street Trust",
       "seeks_stable_price": true,
       "series_id": "S000053607",
-      "source_filing": "0000035402-26-006945",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003540226006945/primary_doc.xml",
+      "source_filing": "0000035402-26-007800",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003540226007800/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7606,12 +7610,12 @@
       "registrant_name": "Charles Schwab Family of Funds",
       "seeks_stable_price": true,
       "series_id": "S000053802",
-      "source_filing": "0001410368-26-111026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/857156/000141036826111026/primary_doc.xml",
+      "source_filing": "0001410368-26-127720",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/857156/000141036826127720/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7625,8 +7629,8 @@
       "registrant_name": "Master Trust",
       "seeks_stable_price": true,
       "series_id": "S000054189",
-      "source_filing": "0001410368-26-111069",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1403166/000141036826111069/primary_doc.xml",
+      "source_filing": "0001410368-26-127588",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1403166/000141036826127588/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -7661,7 +7665,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -7675,12 +7679,12 @@
       "registrant_name": "Prudential Investment Portfolios 2",
       "seeks_stable_price": false,
       "series_id": "S000055237",
-      "source_filing": "0001193125-26-450140",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1099692/000119312526450140/primary_doc.xml",
+      "source_filing": "0001193125-26-488608",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1099692/000119312526488608/primary_doc.xml",
       "stable_price_per_share": 0.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7694,12 +7698,12 @@
       "registrant_name": "UBS Series Funds",
       "seeks_stable_price": true,
       "series_id": "S000056215",
-      "source_filing": "0001410368-26-111084",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826111084/primary_doc.xml",
+      "source_filing": "0001410368-26-127596",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826127596/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7713,12 +7717,12 @@
       "registrant_name": "Fidelity Hereford Street Trust",
       "seeks_stable_price": true,
       "series_id": "S000056367",
-      "source_filing": "0000035402-26-006936",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/917286/000003540226006936/primary_doc.xml",
+      "source_filing": "0000035402-26-007797",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/917286/000003540226007797/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7732,12 +7736,12 @@
       "registrant_name": "STATE STREET INSTITUTIONAL INVESTMENT TRUST",
       "seeks_stable_price": true,
       "series_id": "S000058519",
-      "source_filing": "0001410368-26-111009",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826111009/primary_doc.xml",
+      "source_filing": "0001410368-26-127645",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826127645/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7771,8 +7775,8 @@
       "registrant_name": "Northern Institutional Funds",
       "seeks_stable_price": true,
       "series_id": "S000058876",
-      "source_filing": "0002066578-26-003599",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/710124/000206657826003599/primary_doc.xml",
+      "source_filing": "0002066578-26-004419",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/710124/000206657826004419/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -7795,7 +7799,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
@@ -7809,8 +7813,8 @@
       "registrant_name": "Fidelity Salem Street Trust",
       "seeks_stable_price": false,
       "series_id": "S000059873",
-      "source_filing": "0000035402-26-006949",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003540226006949/primary_doc.xml",
+      "source_filing": "0000035402-26-007776",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003540226007776/primary_doc.xml",
       "stable_price_per_share": null
     },
     {
@@ -7837,7 +7841,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
         {
@@ -7863,12 +7867,12 @@
       "registrant_name": "JPMORGAN TRUST IV",
       "seeks_stable_price": false,
       "series_id": "S000061245",
-      "source_filing": "0002071691-26-025496",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1659326/000207169126025496/primary_doc.xml",
+      "source_filing": "0002071691-26-029358",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1659326/000207169126029358/primary_doc.xml",
       "stable_price_per_share": null
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7882,12 +7886,12 @@
       "registrant_name": "Advisers Investment Trust",
       "seeks_stable_price": true,
       "series_id": "S000062062",
-      "source_filing": "0002066578-26-003585",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1516523/000206657826003585/primary_doc.xml",
+      "source_filing": "0002066578-26-004422",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1516523/000206657826004422/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7901,12 +7905,12 @@
       "registrant_name": "JPMORGAN TRUST IV",
       "seeks_stable_price": true,
       "series_id": "S000063113",
-      "source_filing": "0002071691-26-025499",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1659326/000207169126025499/primary_doc.xml",
+      "source_filing": "0002071691-26-029362",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1659326/000207169126029362/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7920,12 +7924,12 @@
       "registrant_name": "NYLIM FUNDS TRUST",
       "seeks_stable_price": true,
       "series_id": "S000063122",
-      "source_filing": "0002071691-26-025507",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1469192/000207169126025507/primary_doc.xml",
+      "source_filing": "0002071691-26-029367",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1469192/000207169126029367/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7943,12 +7947,12 @@
       "registrant_name": "Invesco Variable Insurance Funds",
       "seeks_stable_price": true,
       "series_id": "S000064656",
-      "source_filing": "0001193125-26-451103",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/896435/000119312526451103/primary_doc.xml",
+      "source_filing": "0001193125-26-489582",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/896435/000119312526489582/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7978,12 +7982,12 @@
       "registrant_name": "Invesco Investment Securities Funds",
       "seeks_stable_price": true,
       "series_id": "S000064669",
-      "source_filing": "0001193125-26-451094",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/842790/000119312526451094/primary_doc.xml",
+      "source_filing": "0001193125-26-489578",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/842790/000119312526489578/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -7997,8 +8001,8 @@
       "registrant_name": "Capital Group Central Fund Series - Capital Group Central Cash Fund",
       "seeks_stable_price": false,
       "series_id": "S000064714",
-      "source_filing": "0001193125-26-451334",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1757150/000119312526451334/primary_doc.xml",
+      "source_filing": "0001193125-26-489132",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1757150/000119312526489132/primary_doc.xml",
       "stable_price_per_share": 0.0
     },
     {
@@ -8021,7 +8025,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -8039,12 +8043,12 @@
       "registrant_name": "Legg Mason Partners Institutional Trust",
       "seeks_stable_price": true,
       "series_id": "S000066839",
-      "source_filing": "0001193125-26-451622",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/889512/000119312526451622/primary_doc.xml",
+      "source_filing": "0001193125-26-489492",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/889512/000119312526489492/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -8058,12 +8062,12 @@
       "registrant_name": "Legg Mason Partners Institutional Trust",
       "seeks_stable_price": false,
       "series_id": "S000066840",
-      "source_filing": "0001193125-26-451621",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/889512/000119312526451621/primary_doc.xml",
+      "source_filing": "0001193125-26-489491",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/889512/000119312526489491/primary_doc.xml",
       "stable_price_per_share": 0.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -8081,8 +8085,8 @@
       "registrant_name": "Legg Mason Partners Institutional Trust",
       "seeks_stable_price": true,
       "series_id": "S000066841",
-      "source_filing": "0001193125-26-451623",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/889512/000119312526451623/primary_doc.xml",
+      "source_filing": "0001193125-26-489494",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/889512/000119312526489494/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -8140,44 +8144,44 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
-        {
-          "class_id": "C000233538",
-          "ticker": "FGVXX"
-        },
-        {
-          "class_id": "C000233535",
-          "ticker": "FGDXX"
-        },
-        {
-          "class_id": "C000233539",
-          "ticker": "FGZXX"
-        },
-        {
-          "class_id": "C000233536",
-          "ticker": "FGUXX"
-        },
         {
           "class_id": "C000233532",
           "ticker": "FPPXX"
         },
         {
-          "class_id": "C000233540",
-          "ticker": "FVIXX"
+          "class_id": "C000233533",
+          "ticker": "FTGXX"
         },
         {
           "class_id": "C000233534",
           "ticker": "FAAXX"
         },
         {
+          "class_id": "C000233535",
+          "ticker": "FGDXX"
+        },
+        {
+          "class_id": "C000233536",
+          "ticker": "FGUXX"
+        },
+        {
           "class_id": "C000233537",
           "ticker": "FGXXX"
         },
         {
-          "class_id": "C000233533",
-          "ticker": "FTGXX"
+          "class_id": "C000233538",
+          "ticker": "FGVXX"
+        },
+        {
+          "class_id": "C000233539",
+          "ticker": "FGZXX"
+        },
+        {
+          "class_id": "C000233540",
+          "ticker": "FVIXX"
         }
       ],
       "is_retail": false,
@@ -8186,29 +8190,29 @@
       "registrant_name": "First American Funds Trust",
       "seeks_stable_price": true,
       "series_id": "S000074975",
-      "source_filing": "0000894189-26-030224",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1890141/000089418926030224/primary_doc.xml",
+      "source_filing": "0000894189-26-032355",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1890141/000089418926032355/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
-        {
-          "class_id": "C000233542",
-          "ticker": "FAIXX"
-        },
-        {
-          "class_id": "C000233544",
-          "ticker": "FPIXX"
-        },
         {
           "class_id": "C000233541",
           "ticker": "FPZXX"
         },
         {
+          "class_id": "C000233542",
+          "ticker": "FAIXX"
+        },
+        {
           "class_id": "C000233543",
           "ticker": "FIUXX"
+        },
+        {
+          "class_id": "C000233544",
+          "ticker": "FPIXX"
         }
       ],
       "is_retail": false,
@@ -8217,37 +8221,37 @@
       "registrant_name": "First American Funds Trust",
       "seeks_stable_price": false,
       "series_id": "S000074976",
-      "source_filing": "0000894189-26-030223",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1890141/000089418926030223/primary_doc.xml",
+      "source_filing": "0000894189-26-032357",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1890141/000089418926032357/primary_doc.xml",
       "stable_price_per_share": null
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
-          "class_id": "C000233546",
-          "ticker": "FZRXX"
+          "class_id": "C000233545",
+          "ticker": "FEIXX"
         },
         {
-          "class_id": "C000233549",
-          "ticker": "FPUXX"
+          "class_id": "C000233546",
+          "ticker": "FZRXX"
         },
         {
           "class_id": "C000233547",
           "ticker": "FYRXX"
         },
         {
-          "class_id": "C000233545",
-          "ticker": "FEIXX"
+          "class_id": "C000233548",
+          "ticker": "FXRXX"
+        },
+        {
+          "class_id": "C000233549",
+          "ticker": "FPUXX"
         },
         {
           "class_id": "C000233550",
           "ticker": "FAPXX"
-        },
-        {
-          "class_id": "C000233548",
-          "ticker": "FXRXX"
         }
       ],
       "is_retail": true,
@@ -8256,14 +8260,22 @@
       "registrant_name": "First American Funds Trust",
       "seeks_stable_price": true,
       "series_id": "S000074977",
-      "source_filing": "0000894189-26-030222",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1890141/000089418926030222/primary_doc.xml",
+      "source_filing": "0000894189-26-032359",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1890141/000089418926032359/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Other Tax Exempt",
       "classes": [
+        {
+          "class_id": "C000233551",
+          "ticker": "FTJXX"
+        },
+        {
+          "class_id": "C000233552",
+          "ticker": "FHIXX"
+        },
         {
           "class_id": "C000233553",
           "ticker": "FFCXX"
@@ -8273,16 +8285,8 @@
           "ticker": "FTZXX"
         },
         {
-          "class_id": "C000233551",
-          "ticker": "FTJXX"
-        },
-        {
           "class_id": "C000233555",
           "ticker": "FTAXX"
-        },
-        {
-          "class_id": "C000233552",
-          "ticker": "FHIXX"
         }
       ],
       "is_retail": true,
@@ -8291,29 +8295,25 @@
       "registrant_name": "First American Funds Trust",
       "seeks_stable_price": true,
       "series_id": "S000074978",
-      "source_filing": "0000894189-26-030221",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1890141/000089418926030221/primary_doc.xml",
+      "source_filing": "0000894189-26-032356",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1890141/000089418926032356/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
-        {
-          "class_id": "C000233558",
-          "ticker": "FTTXX"
-        },
         {
           "class_id": "C000233556",
           "ticker": "FTDXX"
         },
         {
-          "class_id": "C000233563",
-          "ticker": "FUZXX"
+          "class_id": "C000233557",
+          "ticker": "FUPXX"
         },
         {
-          "class_id": "C000233562",
-          "ticker": "FATXX"
+          "class_id": "C000233558",
+          "ticker": "FTTXX"
         },
         {
           "class_id": "C000233559",
@@ -8328,8 +8328,12 @@
           "ticker": "FOCXX"
         },
         {
-          "class_id": "C000233557",
-          "ticker": "FUPXX"
+          "class_id": "C000233562",
+          "ticker": "FATXX"
+        },
+        {
+          "class_id": "C000233563",
+          "ticker": "FUZXX"
         }
       ],
       "is_retail": false,
@@ -8338,41 +8342,41 @@
       "registrant_name": "First American Funds Trust",
       "seeks_stable_price": true,
       "series_id": "S000074979",
-      "source_filing": "0000894189-26-030225",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1890141/000089418926030225/primary_doc.xml",
+      "source_filing": "0000894189-26-032358",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1890141/000089418926032358/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
-          "class_id": "C000233569",
-          "ticker": "FOEXX"
+          "class_id": "C000233564",
+          "ticker": "FODXX"
         },
         {
           "class_id": "C000233565",
           "ticker": "FTKXX"
         },
         {
-          "class_id": "C000259220",
-          "ticker": "FORXX"
+          "class_id": "C000233566",
+          "ticker": "FUIXX"
         },
         {
           "class_id": "C000233567",
           "ticker": "FOYXX"
         },
         {
-          "class_id": "C000233566",
-          "ticker": "FUIXX"
-        },
-        {
           "class_id": "C000233568",
           "ticker": "FOZXX"
         },
         {
-          "class_id": "C000233564",
-          "ticker": "FODXX"
+          "class_id": "C000233569",
+          "ticker": "FOEXX"
+        },
+        {
+          "class_id": "C000259220",
+          "ticker": "FORXX"
         }
       ],
       "is_retail": false,
@@ -8381,12 +8385,12 @@
       "registrant_name": "First American Funds Trust",
       "seeks_stable_price": true,
       "series_id": "S000074980",
-      "source_filing": "0000894189-26-030226",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1890141/000089418926030226/primary_doc.xml",
+      "source_filing": "0000894189-26-032354",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1890141/000089418926032354/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -8400,12 +8404,12 @@
       "registrant_name": "BlackRock Funds",
       "seeks_stable_price": true,
       "series_id": "S000077205",
-      "source_filing": "0001193125-26-451092",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/844779/000119312526451092/primary_doc.xml",
+      "source_filing": "0001193125-26-488688",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/844779/000119312526488688/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -8419,8 +8423,8 @@
       "registrant_name": "Prudential Government Money Market Fund, Inc.",
       "seeks_stable_price": true,
       "series_id": "S000080446",
-      "source_filing": "0001193125-26-450124",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/67590/000119312526450124/primary_doc.xml",
+      "source_filing": "0001193125-26-488610",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/67590/000119312526488610/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -8474,7 +8478,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -8488,12 +8492,12 @@
       "registrant_name": "Texas Capital Funds Trust",
       "seeks_stable_price": true,
       "series_id": "S000082305",
-      "source_filing": "0000910472-26-016798",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1972459/000091047226016798/primary_doc.xml",
+      "source_filing": "0000910472-26-019347",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1972459/000091047226019347/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -8511,12 +8515,12 @@
       "registrant_name": "UBS Series Funds",
       "seeks_stable_price": true,
       "series_id": "S000083382",
-      "source_filing": "0001410368-26-111079",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826111079/primary_doc.xml",
+      "source_filing": "0001410368-26-127590",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826127590/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -8538,12 +8542,12 @@
       "registrant_name": "XD Fund Trust",
       "seeks_stable_price": true,
       "series_id": "S000083789",
-      "source_filing": "0000910472-26-016732",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1997375/000091047226016732/primary_doc.xml",
+      "source_filing": "0000910472-26-019295",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1997375/000091047226019295/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -8561,12 +8565,12 @@
       "registrant_name": "UBS Series Funds",
       "seeks_stable_price": true,
       "series_id": "S000084282",
-      "source_filing": "0001410368-26-111082",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826111082/primary_doc.xml",
+      "source_filing": "0001410368-26-127601",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826127601/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -8584,8 +8588,8 @@
       "registrant_name": "UBS Series Funds",
       "seeks_stable_price": true,
       "series_id": "S000084283",
-      "source_filing": "0001410368-26-111081",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826111081/primary_doc.xml",
+      "source_filing": "0001410368-26-127593",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1060517/000141036826127593/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -8608,7 +8612,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -8622,12 +8626,12 @@
       "registrant_name": "Master Trust",
       "seeks_stable_price": true,
       "series_id": "S000085171",
-      "source_filing": "0001410368-26-111071",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1403166/000141036826111071/primary_doc.xml",
+      "source_filing": "0001410368-26-127587",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1403166/000141036826127587/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -8641,12 +8645,12 @@
       "registrant_name": "TCW Funds, Inc.",
       "seeks_stable_price": true,
       "series_id": "S000085371",
-      "source_filing": "0001193125-26-451068",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/892071/000119312526451068/primary_doc.xml",
+      "source_filing": "0001193125-26-489231",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/892071/000119312526489231/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -8676,12 +8680,12 @@
       "registrant_name": "STATE STREET INSTITUTIONAL INVESTMENT TRUST",
       "seeks_stable_price": true,
       "series_id": "S000086381",
-      "source_filing": "0001410368-26-111010",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826111010/primary_doc.xml",
+      "source_filing": "0001410368-26-127651",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826127651/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -8711,12 +8715,12 @@
       "registrant_name": "STATE STREET INSTITUTIONAL INVESTMENT TRUST",
       "seeks_stable_price": true,
       "series_id": "S000086382",
-      "source_filing": "0001410368-26-111014",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826111014/primary_doc.xml",
+      "source_filing": "0001410368-26-127647",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826127647/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -8746,12 +8750,12 @@
       "registrant_name": "STATE STREET INSTITUTIONAL INVESTMENT TRUST",
       "seeks_stable_price": true,
       "series_id": "S000086383",
-      "source_filing": "0001410368-26-111008",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826111008/primary_doc.xml",
+      "source_filing": "0001410368-26-127646",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826127646/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Single State",
       "classes": [
         {
@@ -8781,12 +8785,12 @@
       "registrant_name": "Goldman Sachs Trust",
       "seeks_stable_price": true,
       "series_id": "S000086404",
-      "source_filing": "0001193125-26-451750",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526451750/primary_doc.xml",
+      "source_filing": "0001193125-26-489599",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526489599/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Single State",
       "classes": [
         {
@@ -8816,12 +8820,12 @@
       "registrant_name": "Goldman Sachs Trust",
       "seeks_stable_price": true,
       "series_id": "S000086405",
-      "source_filing": "0001193125-26-451752",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526451752/primary_doc.xml",
+      "source_filing": "0001193125-26-489601",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526489601/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -8835,21 +8839,21 @@
       "registrant_name": "Texas Capital Funds Trust",
       "seeks_stable_price": false,
       "series_id": "S000086506",
-      "source_filing": "0000910472-26-016799",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1972459/000091047226016799/primary_doc.xml",
+      "source_filing": "0000910472-26-019348",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1972459/000091047226019348/primary_doc.xml",
       "stable_price_per_share": null
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
-          "class_id": "C000261149",
-          "ticker": "FYOXX"
-        },
-        {
           "class_id": "C000255665",
           "ticker": "FYHXX"
+        },
+        {
+          "class_id": "C000261149",
+          "ticker": "FYOXX"
         }
       ],
       "is_retail": false,
@@ -8858,8 +8862,8 @@
       "registrant_name": "Fidelity Hereford Street Trust",
       "seeks_stable_price": true,
       "series_id": "S000089156",
-      "source_filing": "0000035402-26-006941",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/917286/000003540226006941/primary_doc.xml",
+      "source_filing": "0000035402-26-007787",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/917286/000003540226007787/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -8955,7 +8959,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -8969,8 +8973,8 @@
       "registrant_name": "Schwab Strategic Trust",
       "seeks_stable_price": false,
       "series_id": "S000092777",
-      "source_filing": "0001410368-26-111032",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1454889/000141036826111032/primary_doc.xml",
+      "source_filing": "0001410368-26-127719",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1454889/000141036826127719/primary_doc.xml",
       "stable_price_per_share": 0.0
     },
     {
@@ -9001,7 +9005,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -9015,12 +9019,12 @@
       "registrant_name": "Simplify Exchange Traded Funds",
       "seeks_stable_price": false,
       "series_id": "S000093622",
-      "source_filing": "0001193125-26-449481",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1810747/000119312526449481/primary_doc.xml",
+      "source_filing": "0001193125-26-489139",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1810747/000119312526489139/primary_doc.xml",
       "stable_price_per_share": 0.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -9042,12 +9046,12 @@
       "registrant_name": "The Lazard Funds, Inc.",
       "seeks_stable_price": true,
       "series_id": "S000095204",
-      "source_filing": "0001410368-26-111043",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/874964/000141036826111043/primary_doc.xml",
+      "source_filing": "0001410368-26-127632",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/874964/000141036826127632/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -9061,8 +9065,8 @@
       "registrant_name": "J.P. Morgan Exchange-Traded Fund Trust",
       "seeks_stable_price": false,
       "series_id": "S000095264",
-      "source_filing": "0002071691-26-025492",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1485894/000207169126025492/primary_doc.xml",
+      "source_filing": "0002071691-26-029353",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1485894/000207169126029353/primary_doc.xml",
       "stable_price_per_share": null
     },
     {
@@ -9085,7 +9089,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -9099,8 +9103,8 @@
       "registrant_name": "Goldman Sachs Trust",
       "seeks_stable_price": true,
       "series_id": "S000096115",
-      "source_filing": "0001193125-26-451774",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526451774/primary_doc.xml",
+      "source_filing": "0001193125-26-489626",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526489626/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -9161,7 +9165,7 @@
       "stable_price_per_share": null
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -9175,12 +9179,12 @@
       "registrant_name": "STATE STREET INSTITUTIONAL INVESTMENT TRUST",
       "seeks_stable_price": false,
       "series_id": "S000100105",
-      "source_filing": "0001410368-26-111015",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826111015/primary_doc.xml",
+      "source_filing": "0001410368-26-127644",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826127644/primary_doc.xml",
       "stable_price_per_share": 0.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -9198,12 +9202,12 @@
       "registrant_name": "STATE STREET INSTITUTIONAL INVESTMENT TRUST",
       "seeks_stable_price": true,
       "series_id": "S000101071",
-      "source_filing": "0001410368-26-111011",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826111011/primary_doc.xml",
+      "source_filing": "0001410368-26-127643",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826127643/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Prime",
       "classes": [
         {
@@ -9233,12 +9237,12 @@
       "registrant_name": "STATE STREET INSTITUTIONAL INVESTMENT TRUST",
       "seeks_stable_price": true,
       "series_id": "S000101207",
-      "source_filing": "0001410368-26-111016",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826111016/primary_doc.xml",
+      "source_filing": "0001410368-26-127649",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1107414/000141036826127649/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -9252,12 +9256,31 @@
       "registrant_name": "Federated Hermes Money Market Obligations Trust",
       "seeks_stable_price": true,
       "series_id": "S000101569",
-      "source_filing": "0001193125-26-451096",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526451096/primary_doc.xml",
+      "source_filing": "0001193125-26-489088",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/856517/000119312526489088/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
+      "category": "Government",
+      "classes": [
+        {
+          "class_id": "C000271836",
+          "ticker": null
+        }
+      ],
+      "is_retail": false,
+      "name": "Invesco Stablecoin Reserves Onchain Fund",
+      "registrant_cik": "0000205007",
+      "registrant_name": "SHORT TERM INVESTMENTS TRUST",
+      "seeks_stable_price": true,
+      "series_id": "S000101624",
+      "source_filing": "0001193125-26-489584",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/205007/000119312526489584/primary_doc.xml",
+      "stable_price_per_share": 1.0
+    },
+    {
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -9271,12 +9294,12 @@
       "registrant_name": "Morgan Stanley Institutional Liquidity Funds",
       "seeks_stable_price": true,
       "series_id": "S000101661",
-      "source_filing": "0001410368-26-111054",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1227155/000141036826111054/primary_doc.xml",
+      "source_filing": "0001410368-26-127748",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1227155/000141036826127748/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -9290,12 +9313,12 @@
       "registrant_name": "JPMorgan Trust IV",
       "seeks_stable_price": true,
       "series_id": "S000101820",
-      "source_filing": "0002071691-26-025495",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1659326/000207169126025495/primary_doc.xml",
+      "source_filing": "0002071691-26-029354",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1659326/000207169126029354/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -9309,12 +9332,12 @@
       "registrant_name": "Goldman Sachs Trust",
       "seeks_stable_price": true,
       "series_id": "S000102982",
-      "source_filing": "0001193125-26-451771",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526451771/primary_doc.xml",
+      "source_filing": "0001193125-26-489623",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526489623/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -9328,12 +9351,12 @@
       "registrant_name": "Goldman Sachs Trust",
       "seeks_stable_price": true,
       "series_id": "S000102983",
-      "source_filing": "0001193125-26-451772",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526451772/primary_doc.xml",
+      "source_filing": "0001193125-26-489625",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526489625/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -9347,8 +9370,8 @@
       "registrant_name": "Fidelity Hereford Street Trust",
       "seeks_stable_price": true,
       "series_id": "S000105361",
-      "source_filing": "0000035402-26-006950",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/917286/000003540226006950/primary_doc.xml",
+      "source_filing": "0000035402-26-007786",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/917286/000003540226007786/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -9371,7 +9394,7 @@
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -9385,12 +9408,12 @@
       "registrant_name": "BlackRock Funds",
       "seeks_stable_price": true,
       "series_id": "S000106600",
-      "source_filing": "0001193125-26-451074",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/844779/000119312526451074/primary_doc.xml",
+      "source_filing": "0001193125-26-488691",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/844779/000119312526488691/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "category": "Government",
       "classes": [
         {
@@ -9408,8 +9431,8 @@
       "registrant_name": "Northern Institutional Funds",
       "seeks_stable_price": true,
       "series_id": "S000108610",
-      "source_filing": "0002066578-26-003601",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/710124/000206657826003601/primary_doc.xml",
+      "source_filing": "0002066578-26-004415",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/710124/000206657826004415/primary_doc.xml",
       "stable_price_per_share": 1.0
     },
     {
@@ -9432,6 +9455,6 @@
       "stable_price_per_share": null
     }
   ],
-  "generated_at": "2026-12-07T18:53:28+00:00",
+  "generated_at": "2026-12-15T01:05:29+00:00",
   "schema_version": "1"
 }
