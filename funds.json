@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-15T01:03:52+00:00",
+  "generated_at": "2026-12-25T04:12:56+00:00",
   "funds": [
     {
       "series_id": "S000002233",
@@ -92,8 +92,8 @@
         "VGSNX",
         "VNQ"
       ],
-      "latest_period": "2026-07-31",
-      "latest_accession": "0000734383-26-000299"
+      "latest_period": "2026-10-31",
+      "latest_accession": "0000734383-26-000395"
     },
     {
       "series_id": "S000002932",
@@ -107,8 +107,8 @@
         "VTSNX",
         "VXUS"
       ],
-      "latest_period": "2026-07-31",
-      "latest_accession": "0000736054-26-000275"
+      "latest_period": "2026-10-31",
+      "latest_accession": "0000736054-26-000369"
     },
     {
       "series_id": "S000004386",
@@ -132,7 +132,7 @@
         "VMFXX"
       ],
       "latest_period": "2026-11-30",
-      "latest_accession": "0001410368-26-127636"
+      "latest_accession": "0001410368-26-135616"
     },
     {
       "series_id": "S000030005",
@@ -163,8 +163,8 @@
         "VTEAX",
         "VTEB"
       ],
-      "latest_period": "2026-07-31",
-      "latest_accession": "0000225997-26-000381"
+      "latest_period": "2026-10-31",
+      "latest_accession": "0000225997-26-000512"
     }
   ]
 }

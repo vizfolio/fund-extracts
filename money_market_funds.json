@@ -9132,7 +9132,7 @@
       "classes": [
         {
           "class_id": "C000266327",
-          "ticker": null
+          "ticker": "RMME"
         }
       ],
       "is_retail": true,
@@ -9455,6 +9455,6 @@
       "stable_price_per_share": null
     }
   ],
-  "generated_at": "2026-12-15T01:05:29+00:00",
+  "generated_at": "2026-12-25T04:13:50+00:00",
   "schema_version": "1"
 }
